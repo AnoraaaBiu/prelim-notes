@@ -1,6 +1,6 @@
 # Past exams
 
-Comprehensive exams by year. The exam text was typed up from the original PDFs; answers are written by former students and are not official solutions. Under every question, open Answers and discussion to post your own answer or reply to someone else's.
+Comprehensive exams by year. The exam text was typed up from the original PDFs; answers are written by former students and are not official solutions. Under every question, each person's answer opens on its own button; open Comments on this answer to discuss it. Use Add your answer under a question to contribute.
 
 | Year | Micro | Macro | Metrics |
 |------|-------|-------|---------|

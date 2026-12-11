@@ -79,8 +79,9 @@ body { color: var(--gh-fg); }
 .md-typeset details.note > summary::before { background-color: var(--gh-fg) !important; }
 .utterances { max-width: 100%; }
 
-/* Answers and discussion box under each question */
-.md-typeset details.qthread { margin: 0.8em 0 1.6em; }
-.md-typeset details.qthread > summary { font-weight: 600; cursor: pointer; }
-.md-typeset .qthread-help { color: var(--gh-muted); font-size: 0.75rem; margin: 0.6em 0.8em 0; }
-.md-typeset .qthread-body { padding: 0 0.4em; }
+/* Answers: one button per person, comments inside each answer */
+.md-typeset details.answer > summary { font-weight: 600; }
+.md-typeset details.acomments { margin: 1em 0 0.4em; font-size: 0.75rem; }
+.md-typeset details.acomments > summary { font-weight: 400; color: var(--gh-muted); }
+.md-typeset .acomments-body { padding: 0 0.4em; }
+.md-typeset .answers-foot { font-size: 0.75rem; color: var(--gh-muted); margin: 0.6em 0 1.6em; }

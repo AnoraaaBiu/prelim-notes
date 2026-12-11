@@ -25,13 +25,17 @@ $$
 \max_x u(x) \quad \text{s.t.} \quad p \cdot x \le w
 $$
 
-??? note "Answer: Name (cohort)"
-    Answer text, indented four spaces.
+??? answer "Anora's answer"
+    Answer text, indented four spaces. Math works: $\\partial u / \\partial x$.
 
-??? note "Answer: Another name (cohort)"
-    Each person's answer is its own block and opens on click.
+??? answer "Another person's answer"
+    Each person's answer is its own button. Readers comment on a specific answer.
 ```
 
-`comments: true` turns on the comment box at the bottom of the page (needs the utterances GitHub app installed on this repository).
+`comments: true` turns on the answer features for the page:
+
+- Each `??? answer "Name's answer"` block under a question becomes a button that opens that person's answer.
+- Inside each answer there is a "Comments on this answer" box. Each answer's comments are stored as their own GitHub issue (via the utterances app installed on this repository), so comments belong to an answer, not to the question.
+- Under each question there is an "Add your answer" link that opens the page source on GitHub. Add a new `??? answer` block under the question; people without write access get a pull request for the owner to merge.
 
 Commit to `main` and the site updates in a minute or two. These are student materials, not official solutions.
