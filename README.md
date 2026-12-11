@@ -39,5 +39,6 @@ $$
 - When an answer is opened, its comments show beside it as side notes, with a box to add one. Comments belong to an answer, not to the question.
 - People can edit or delete their own answers and delete their own comments. The site owner (`admin_github_id` in `mkdocs.yml`) can delete anyone's.
 - Answers and comments written on the page are stored in Supabase. The tables and access rules are in `supabase/schema.sql`; the project URL and public key go in `extra` in `mkdocs.yml`.
+- Pictures in answers are stored in the Supabase bucket `answer-images`; run `supabase/storage.sql` once to create it.
 
 Commit to `main` and the site updates in a minute or two. These are student materials, not official solutions.

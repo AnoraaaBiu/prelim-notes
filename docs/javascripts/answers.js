@@ -127,11 +127,84 @@ document$.subscribe(function () {
     });
     row.appendChild(save);
     if (opts.onCancel) row.appendChild(button("Cancel", "", opts.onCancel));
+    if (opts.pictures && user) {
+      var picker = el("input");
+      picker.type = "file"; picker.accept = "image/*"; picker.multiple = true; picker.hidden = true;
+      var addPictures = function (files) {
+        files = Array.prototype.filter.call(files || [], function (f) { return /^image\//.test(f.type); });
+        if (!files.length) return;
+        msg.textContent = "Uploading picture…";
+        files.reduce(function (p, f) {
+          return p.then(function () {
+            return uploadPicture(f).then(function (r) {
+              if (r.error) { msg.textContent = "Couldn't upload: " + r.error; return; }
+              insertAt(ta, "\n![](" + r.url + ")\n");
+              msg.textContent = "";
+            });
+          });
+        }, Promise.resolve());
+      };
+      picker.addEventListener("change", function () { addPictures(picker.files); picker.value = ""; });
+      ta.addEventListener("paste", function (e) {
+        var files = e.clipboardData && e.clipboardData.files;
+        if (files && files.length) { e.preventDefault(); addPictures(files); }
+      });
+      ta.addEventListener("dragover", function (e) { e.preventDefault(); });
+      ta.addEventListener("drop", function (e) {
+        if (e.dataTransfer && e.dataTransfer.files.length) { e.preventDefault(); addPictures(e.dataTransfer.files); }
+      });
+      row.appendChild(picker);
+      row.appendChild(button("Add picture", "", function () { picker.click(); }));
+    }
     row.appendChild(msg);
-    if (!opts.small) row.appendChild(el("span", "qa-hint", "Markdown and $math$ work."));
+    if (!opts.small) row.appendChild(el("span", "qa-hint", opts.pictures ? "Markdown and $math$ work. You can also paste or drop a picture." : "Markdown and $math$ work."));
     box.appendChild(row);
     setTimeout(function () { (name && !name.value ? name : ta).focus(); }, 0);
     return box;
+  }
+
+  // ---------- pictures ----------
+  // A picture is shrunk in the browser (longest side 1800px, JPEG), uploaded to the
+  // "answer-images" bucket under the writer's own folder, and added to the text as
+  // Markdown, so it shows in the preview and in the posted answer.
+  var BUCKET = "answer-images", MAX_BYTES = 5 * 1024 * 1024;
+  function shrink(file) {
+    return new Promise(function (resolve) {
+      if (!/^image\//.test(file.type) || file.type === "image/gif") return resolve(file);
+      var url = URL.createObjectURL(file), img = new Image();
+      img.onload = function () {
+        var scale = Math.min(1, 1800 / Math.max(img.width, img.height));
+        var c = document.createElement("canvas");
+        c.width = Math.round(img.width * scale); c.height = Math.round(img.height * scale);
+        var g = c.getContext("2d");
+        g.fillStyle = "#ffffff"; g.fillRect(0, 0, c.width, c.height);
+        g.drawImage(img, 0, 0, c.width, c.height);
+        URL.revokeObjectURL(url);
+        c.toBlob(function (b) { resolve(b && b.size < file.size ? b : file); }, "image/jpeg", 0.85);
+      };
+      img.onerror = function () { URL.revokeObjectURL(url); resolve(file); };
+      img.src = url;
+    });
+  }
+  function uploadPicture(file) {
+    return shrink(file).then(function (blob) {
+      var type = blob.type || file.type;
+      if (!/^image\/(png|jpeg|gif|webp)$/.test(type)) return { error: "Use a PNG, JPEG, GIF or WebP picture." };
+      if (blob.size > MAX_BYTES) return { error: "That picture is over 5 MB." };
+      var ext = { "image/png": "png", "image/jpeg": "jpg", "image/gif": "gif", "image/webp": "webp" }[type];
+      var path = user.id + "/" + Date.now() + "-" + Math.random().toString(36).slice(2, 8) + "." + ext;
+      return db.storage.from(BUCKET).upload(path, blob, { contentType: type, upsert: false }).then(function (r) {
+        if (r.error) return { error: r.error.message };
+        return { url: db.storage.from(BUCKET).getPublicUrl(path).data.publicUrl };
+      });
+    }).catch(function (e) { return { error: String(e && e.message || e) }; });
+  }
+  function insertAt(ta, text) {
+    var a = ta.selectionStart != null ? ta.selectionStart : ta.value.length;
+    var b = ta.selectionEnd != null ? ta.selectionEnd : a;
+    ta.value = ta.value.slice(0, a) + text + ta.value.slice(b);
+    ta.selectionStart = ta.selectionEnd = a + text.length;
+    ta.dispatchEvent(new Event("input"));
   }
 
   function signInPrompt(text) {
@@ -259,7 +332,7 @@ document$.subscribe(function () {
         body.style.display = "none";
         meta.style.display = "none";
         var ed = editor({
-          withName: true, name: a.name, text: a.body, placeholder: "Your answer", saveLabel: "Save",
+          withName: true, pictures: true, name: a.name, text: a.body, placeholder: "Your answer", saveLabel: "Save",
           onCancel: function () { ed.remove(); body.style.display = ""; meta.style.display = ""; },
           onSave: function (text, who) {
             return result(db.from("answers").update({ body: text, name: who }).eq("id", a.id)).then(function (err) {
@@ -310,7 +383,7 @@ document$.subscribe(function () {
         foot.innerHTML = "";
         var stored = localStorage.getItem("qa-name") || (user.user_metadata || {}).full_name || login() || "";
         foot.appendChild(editor({
-          withName: true, name: stored.split(" ")[0], placeholder: "Your answer", saveLabel: "Post answer",
+          withName: true, pictures: true, name: stored.split(" ")[0], placeholder: "Your answer", saveLabel: "Post answer",
           onCancel: function () { drawUnit(unit); },
           onSave: function (text, who) {
             localStorage.setItem("qa-name", who);

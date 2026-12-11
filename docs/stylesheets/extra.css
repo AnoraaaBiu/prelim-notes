@@ -133,3 +133,4 @@ body { color: var(--gh-fg); }
 .md-typeset .qa-meta { font-size: 0.68rem; color: var(--gh-muted); margin: 0 0 0.2em; }
 .md-typeset .qa-comment .qa-body p { margin: 0.2em 0; }
 .md-typeset .qa-credit { margin-top: 1em; }
+.md-typeset .qa-body img, .md-typeset .qa-preview img, .md-typeset details.answer img { max-width: 100%; height: auto; border: 1px solid var(--gh-border); border-radius: 4px; }
