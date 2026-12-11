@@ -4,6 +4,7 @@ Comprehensive exams by year. The exam text was typed up from the original PDFs; 
 
 | Year | Micro | Macro | Metrics |
 |------|-------|-------|---------|
+| 2024 |  |  | [Metrics retake](2024/metrics-retake.md) |
 | 2023 | [Micro](2023/micro.md) | [Macro](2023/macro.md) | [Metrics](2023/metrics.md) |
 | 2022 | [Micro](2022/micro.md) | [Macro](2022/macro.md) |  |
 | 2021 | [Micro](2021/micro.md) | [Macro](2021/macro.md) |  |
