@@ -26,7 +26,7 @@ $$
 $$
 
 ??? answer "Anora's answer"
-    Answer text, indented four spaces. Math works: $\\partial u / \\partial x$.
+    Answer text, indented four spaces. Math works: $\partial u / \partial x$.
 
 ??? answer "Another person's answer"
     Each person's answer is its own button. Readers comment on a specific answer.
