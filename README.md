@@ -1,13 +1,12 @@
 # JHU Econ PhD Prelim Notes
 
-Past prelim exams for the Johns Hopkins economics PhD program, with answers written by former students, plus course notes.
+Past prelim exams for the Johns Hopkins economics PhD program, with answers written by former students.
 
 Site: https://anoraaabiu.github.io/jhu-econ-prelim-notes/
 
 ## Layout
 
 - `docs/past-exams/`: one folder per year, one page per subject, e.g. `docs/past-exams/2025/micro.md`. The table in `docs/past-exams/index.md` links to each page.
-- `docs/notes/`: course notes (Macro I, Statistics, Micro I Part I, Micro I Part II).
 
 ## Exam page template
 

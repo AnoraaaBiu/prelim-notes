@@ -1,5 +1,5 @@
 site_name: JHU Econ PhD Prelim Notes
-site_description: Past prelim exams with student answers, and course notes, for the JHU economics PhD
+site_description: Past prelim exams with student answers for the JHU economics PhD
 site_author: Anora Wu
 site_url: https://anoraaabiu.github.io/jhu-econ-prelim-notes/
 repo_url: https://github.com/AnoraaaBiu/jhu-econ-prelim-notes
@@ -48,12 +48,6 @@ extra_css:
 nav:
   - Home: index.md
   - Past exams: past-exams/index.md
-  - Notes:
-      - notes/index.md
-      - Macro I: notes/macro-1.md
-      - Statistics: notes/statistics.md
-      - Micro I Part I: notes/micro-1-part-1.md
-      - Micro I Part II: notes/micro-1-part-2.md
 
 extra:
   generator: false
