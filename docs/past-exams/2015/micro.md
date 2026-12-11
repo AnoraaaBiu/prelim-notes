@@ -29,6 +29,16 @@ Write short succinct notes that bring out the difference between the two concept
 
 **(f)** A core and an individually rational allocation of a finite exchange economy. Does the "equal treatment property" have any meaning and relevance for either solution concept?
 
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/micro-q1-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/micro-q1-2.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 3](answers/micro-q1-3.jpg){ loading=lazy }
+
 ### Question 2 (40 minutes)
 
 Debreu's book, *Theory of Value*, has an existence and a characterization claim regarding competitive allocations. Give succinct statements of each claim. The remainder of this question then asks you about the proofs regarding each of these claims.
@@ -42,6 +52,20 @@ Debreu's book, *Theory of Value*, has an existence and a characterization claim 
 **(iv)** Debreu used Kakutani's theorem to prove the Gale-Nikaido-Debreu lemma. Did Gale use the same proof technique? How about Nikaido? Do these alternative proofs have any substantive relevance for economic theory or are they purely of mathematical interest? Give reasons for your answer.
 
 **(v)** In their formalization of a competitive economy, Arrow-Debreu assumed a finite number of producers each with a convex production set. In his formalization of a competitive economy, Lionel McKenzie assumed a single producer with a convex cone as his or her production set. Explain how an existence result pertaining to the former is technically more general than one pertaining to the latter. However, is there a substantive reason for McKenzie's formalization? Give reasons for your answer.
+
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/micro-q2-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/micro-q2-2.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 3](answers/micro-q2-3.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 4](answers/micro-q2-4.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 5](answers/micro-q2-5.jpg){ loading=lazy }
 
 ## Part B
 
@@ -74,6 +98,18 @@ For the remaining questions, suppose that player 2 observes player 1's choice in
 
 **(g)** True or false: for any value of $x$, there exists a Nash equilibrium in which player 1 gives \$2 to player 2 in the first stage in this game. If true, construct such a Nash equilibrium. If false, explain why.
 
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/micro-q3-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/micro-q3-2.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 3](answers/micro-q3-3.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 4](answers/micro-q3-4.jpg){ loading=lazy }
+
 ### Question 4 (40 minutes)
 
 Consider the following model of pre-trial negotiation between a plaintiff and a defendant. If the case goes to trial, the defendant pays the plaintiff the amount $d > 0$ in damages. It is commonly known that $d = \ell$ with probability $1/2$ and $d = h > \ell$ with probability $1/2$, but only the defendant knows the true value of $d$. Going to trial costs the plaintiff $c > 0$. For simplicity, assume that going to trial costs the defendant 0.
@@ -88,6 +124,18 @@ The game proceeds as follows. The plaintiff first makes a settlement offer, $s >
 
 **(d)** Suppose $(\ell + h)/2 < c$. Does there exist a PBE in which the defendant accepts the settlement if and only if $d = h$? If so, describe such a PBE; if not, explain why not and find a PBE that exists.
 
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/micro-q4-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/micro-q4-2.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 3](answers/micro-q4-3.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 4](answers/micro-q4-4.jpg){ loading=lazy }
+
 ## Part C
 
 ### Question 5 (40 minutes)
@@ -98,6 +146,16 @@ Consider an expected utility maximizing, risk-averse, decision maker (DM) whose 
 
 **(b)** Suppose that there is a second expected utility maximizing DM who is more risk averse than the first in the sense of Arrow-Pratt. Facing the same risks (described above) and the same insurance terms, will the more risk-averse DM take out more comprehensive coverage than the less risk-averse DM? Prove your assertion.
 
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/micro-q5-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/micro-q5-2.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 3](answers/micro-q5-3.jpg){ loading=lazy }
+
 ### Question 6 (40 minutes)
 
 Consider a risk-averse expected utility maximizing decision maker (DM) whose initial wealth is \$$w$ facing the risk of loss of \$$x$, with probability $\theta$, where $w > x > 0$. Suppose that the only source of insurance is an expected-profit maximizing monopolist.
@@ -105,3 +163,15 @@ Consider a risk-averse expected utility maximizing decision maker (DM) whose ini
 **(a)** Characterize the contract the monopolist will offer to the DM if $\theta$ is observed by the monopolist (that is, if $\theta$ is public information).
 
 **(b)** Suppose, instead, that $\theta$ can take one of two values, $\{\theta_L, \theta_H\}$, where $\theta_H > \theta_L > 0$. Moreover, assume that the value of $\theta$ is private information of the DM, but the probability of $\theta_L$ is $\lambda$, $1 > \lambda > 0$, which is known to the monopoly insurer. Characterize the contract the monopolist will offer to the DM.
+
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/micro-q6-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/micro-q6-2.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 3](answers/micro-q6-3.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 4](answers/micro-q6-4.jpg){ loading=lazy }

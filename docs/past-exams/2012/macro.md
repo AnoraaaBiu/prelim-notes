@@ -38,6 +38,14 @@ where $Y_t$ is output, $K_t$ is physical capital, $H_t$ is human capital, $\mu$ 
 
 **7.** Next, consider the case where there are constant returns to scale so that $\alpha+\beta=1$. Compare the results for the case of constant returns to scale with those for the case of increasing returns to scale. Specifically: (a) Compare the steady state values of $g^*$ and $z^*$. (b) Compare the phase diagrams that describe the nature of the dynamics for the growth rate of physical capital. (c) Compare the effects on the economy of an increase in $\mu$ on the growth rate of physical capital. (d) Compare the effects on the steady state value of the growth rate of output. Most importantly, provide an economic explanation of any differences in results that may occur.
 
+??? answer "Huan Dong's answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-q1-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/macro-q1-2.jpg){ loading=lazy }
+
 ## Part II
 
 **Interpreting Global Saving and Asset Price Movements.** In an attempt to explain historically low levels of real interest rates, Bernanke (2005) hypothesized that a "global saving glut" had emerged.
@@ -83,6 +91,16 @@ b) The collapse in the prices of risky assets was a 'self-fulfilling prophecy': 
 
 c) Neither job insecurity nor self-fulfilling prophecies were involved; instead, households' perceptions of the underlying "true" degree of risk associated with different asset classes changed. Specifically, investments in housing, which had previously been viewed as safe, now became viewed as risky.
 
+??? answer "Huan Dong's answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-q2-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/macro-q2-2.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 3](answers/macro-q2-3.jpg){ loading=lazy }
+
 ## Part III
 
 **Classic Macro Models.** This question has two separate parts (A and B) with equal weights.
@@ -100,6 +118,14 @@ Consider the textbook Solow growth model. Let $s$ be the saving rate, $n$ the po
 **(b)** Now suppose a social planner chooses the saving rate for the economy, taking as given the other parameters of the model. The planner sets the saving rate to the value that maximizes steady-state consumption per capita. Suppose there is a permanent shift in the production function: As in the second shock above, output per capita changes from $k^a$ to $\mu k^a$, $\mu > 1$. What effect does this technology shift have on the planner's choice of $s$? For this problem, prove your answer mathematically.
 
 **(c)** In a paragraph or two, discuss the following statement: "The Solow model implies that higher saving rates raise per capita income. In the real world, countries with low saving rates tend to have lower incomes per capita than countries with high saving rates. Thus the textbook Solow model explains a large part of the differences in living standards across countries."
+
+??? answer "Huan Dong's answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-q3-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/macro-q3-2.jpg){ loading=lazy }
 
 ### Part B
 
@@ -132,3 +158,11 @@ For each case, assume that, when they make their decisions in period 1, agents k
 **(c)** Under which of the three assumptions about the price level does output change the most from period 0 to period 1? Under which assumption does it change the least? Explain.
 
 **(d)** "Money is neutral if prices are flexible. The more rigid are prices, the greater the real effects of money." Discuss this statement in a paragraph or two. Incorporate basic macroeconomic principles and the lessons of this problem.
+
+??? answer "Huan Dong's answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-q4-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/macro-q4-2.jpg){ loading=lazy }

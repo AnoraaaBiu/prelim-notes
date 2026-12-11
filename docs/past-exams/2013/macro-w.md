@@ -45,6 +45,20 @@ where $D_t$ is government debt, which is held by the representative consumer, $\
 
 **5.** Assume that the government could default at time 0, in which case its debt is reduced to zero and the government does not need to levy any tax. However, a default disrupts the economy and permanently reduces labor productivity from $A$ to $A(1 - \delta)$ where $\delta$ is an exogenous parameter. The government decides whether or not to default so as to maximize the welfare of the representative consumer. What is the threshold in the debt-to-GDP ratio, $d_0$, that triggers a default? [You will first derive an expression that gives initial welfare, $U_0$, in function of $\rho$, $A$ and $\tau$.] What is the maximum level of the debt-to-GDP ratio that the government will bear without defaulting if $\rho = 5\%$ and $\delta = 1\%$?
 
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-w-q1-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/macro-w-q1-2.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 3](answers/macro-w-q1-3.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 4](answers/macro-w-q1-4.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 5](answers/macro-w-q1-5.jpg){ loading=lazy }
+
 ## Part II: Long Analytical Question
 
 **Buffer Stock Saving and Balance Sheets.**
@@ -73,6 +87,18 @@ Experiments:
 - **a)** Suddenly and without warning, consumers become more optimistic about the probability becoming unemployed: They believe there has been a permanent improvement in the functioning of the labor market so that the probability of unemployment $\mho$ will be lower forever. This period of optimism lasts for six years, and then suddenly reverses itself (unemployment expectations revert to their previous value).
 - **b)** Suddenly and without warning, the government announces a permanent increase in the generosity of the unemployment insurance system (specifically: $\eta$ goes from $\underline{\eta}$ before period $t$ to $\bar{\eta} > \underline{\eta}$ in period $t$). Everyone believes this change is permanent. For six years, the change in the program persists. Then, without warning, the government reduces the generosity of the unemployment system back to its original level ($\eta$ goes back down to $\underline{\eta}$).
 - **c)** Suddenly and without warning, consumers become more optimistic about future income growth: They believe there has been a permanent improvement in $\Gamma$. This period of optimism lasts for six years, and then suddenly reverses itself (growth expectations revert to their previous value).
+
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-w-q2-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/macro-w-q2-2.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 3](answers/macro-w-q2-3.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 4](answers/macro-w-q2-4.jpg){ loading=lazy }
 
 ### References
 
@@ -116,6 +142,18 @@ $$\pi^e = G(Y), \quad G' > 0$$
 - Draw versions of the IS and LM curves for this model, and explain clearly why they look similar to or different from the curves when $\pi^e$ is exogenous.
 - Is the sign of $di/dM$ positive, negative or ambiguous? Give either a mathematical proof or a clear explanation using the ISLM graph.
 
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-w-q3-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/macro-w-q3-2.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 3](answers/macro-w-q3-3.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 4](answers/macro-w-q3-4.jpg){ loading=lazy }
+
 ### Question B
 
 Consider the following model of an economy:
@@ -154,3 +192,13 @@ where Var means variance.
 
 - Is this a reasonable objective for the central bank? Explain.
 - With this objective function, what values of $\theta_1$ and $\theta_2$ should the central bank choose?
+
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-w-q4-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/macro-w-q4-2.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 3](answers/macro-w-q4-3.jpg){ loading=lazy }

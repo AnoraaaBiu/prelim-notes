@@ -31,6 +31,14 @@ Each of the following statements is valid or invalid. If valid, provide an argum
 
 **(g)** A core allocation of a finite exchange economy exhibits the "equal treatment property" because it is a subset of a Pareto optimal allocation of the economy.
 
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/micro-q1-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/micro-q1-2.jpg){ loading=lazy }
+
 ### Question 2 (40 minutes)
 
 Consider an exchange economy with two goods and two consumers, $A$ and $B$. Consumer $A$ likes both commodities equally and has tastes parametrized by linear indifference curves $x + y$. The preferences of consumer $B$ are given by $\min[x, y]$ and thus parametrized by kinked (Leontief) indifference curves. Consumer $A$'s initial endowment is $(6, 2)$ and consumer $B$'s initial endowment is $(4, 6)$. For this situation:
@@ -46,6 +54,18 @@ Consider an exchange economy with two goods and two consumers, $A$ and $B$. Cons
 **(v)** Determine a competitive equilibrium for this economy.
 
 **(vi)** Explain clearly what features of this numerical example do not carry over to the general theory as developed not only in Debreu's *Theory of Value*, but also embracing questions concerned with cardinality of competitive equilibria and the relationship between core and competitive allocations.
+
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/micro-q2-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/micro-q2-2.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 3](answers/micro-q2-3.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 4](answers/micro-q2-4.jpg){ loading=lazy }
 
 ## Part B
 
@@ -73,6 +93,12 @@ The payoff of each player is the sum of the payoffs from two periods.
 
 **(c)** Construct a subgame perfect equilibrium in which each player chooses $C$ in the first period.
 
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/micro-q3-1.jpg){ loading=lazy }
+
 ### Question 4 (40 minutes)
 
 Consider the following game:
@@ -84,6 +110,16 @@ In words: player 1 chooses A, which ends the game with payoffs $(2, 3, 3)$, or B
 **(a)** Define weak sequential equilibrium for this game.
 
 **(b)** Find the weak sequential equilibria.
+
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/micro-q4-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/micro-q4-2.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 3](answers/micro-q4-3.jpg){ loading=lazy }
 
 ## Part C
 
@@ -97,6 +133,14 @@ Consider an agent whose preference relation, $\succcurlyeq$, on the set $D_J$ of
 
 **(c)** What is the representation of $\succcurlyeq$?
 
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/micro-q5-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/micro-q5-2.jpg){ loading=lazy }
+
 ### Question 6 (40 minutes)
 
 Consider a competitive insurance market in which the riskiness of agents may be modified by taking risk-reducing measures, and that taking these measures costs money. The agents are identical except for the cost of taking the risk reducing measures. Assume that the agents are risk averse, have initial wealth $w$, and they are exposed to the risk of losing the amount $x$, $0 < x > w$. Assume that there are two levels of risk, $p_1 < p_0$, where $p_1$ denotes the probability of loss if the risk-reducing measures are implemented and $p_0$ denotes the probability of loss if they are not.
@@ -108,3 +152,11 @@ The insurers in this market are expected profit maximizers and compete by offeri
 **(a)** Define an equilibrium for this market (hint: think of a modified version of the Rothschild-Stiglitz screening equilibrium).
 
 **(b)** Describe to the best of your ability the nature of possible equilibria in this market (that is, what are the equilibrium contracts).
+
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/micro-q6-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/micro-q6-2.jpg){ loading=lazy }

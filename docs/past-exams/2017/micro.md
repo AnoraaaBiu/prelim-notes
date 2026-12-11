@@ -38,6 +38,20 @@ These questions concern the investigation of two results of consequence for Walr
 1. Comment on why existence theorems in Walrasian general equilibrium theory, or in Cournot-Nash non-cooperative game theory, rely on Kakutani's theorem rather than that of Brouwer.
 2. Comment on why either fixed-point theorem has nothing to say on the cardinality of the set of fixed points. Has this issue any importance for questions of computation? Or of comparative statics?
 
+??? answer "Matt Zahn's answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/micro-q1-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/micro-q1-2.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 3](answers/micro-q1-3.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 4](answers/micro-q1-4.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 5](answers/micro-q1-5.jpg){ loading=lazy }
+
 ### Question 2 (30 minutes)
 
 **(a)**
@@ -56,6 +70,20 @@ These questions concern the investigation of two results of consequence for Walr
 1. Give a statement of the second fundamental theorem of welfare economics for a pure exchange economy with two agents and two commodities.
 2. Briefly elucidate the use of the separating hyperplane theorem in the proof of the second fundamental theorem as you state it above.
 3. Give an informal verbal description of how the theorem would generalize for an economy with an arbitrary number of finite commodities, consumers and producers as articulated in Debreu's *Theory of Value*.
+
+??? answer "Matt Zahn's answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/micro-q2-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/micro-q2-2.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 3](answers/micro-q2-3.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 4](answers/micro-q2-4.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 5](answers/micro-q2-5.jpg){ loading=lazy }
 
 ## Section B
 

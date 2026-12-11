@@ -27,6 +27,14 @@ This question consists of five parts.
 
 **(e)** The question of the existence of a competitive equilibrium in an economy presupposes the solution of programming problems, but is conceptually more complicated on account of "interdependence" between agents' actions. Elucidate the nature of this interdependence and suggest a mathematical theorem that allows one to handle it.
 
+??? answer "Huan Zeng's answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/micro-q1-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/micro-q1-2.jpg){ loading=lazy }
+
 ### Question 2 (40 minutes)
 
 Each of the following statements is loosely expressed, but it should give you a general idea of what is being asserted. Prove the ones that are correct, and give counterexamples to those that are false. Feel free to formalize the statement further if you feel the need to do so before launching into a proof or a counterexample. Also, bear in mind that the simpler the counterexample, the better.
@@ -42,6 +50,14 @@ Each of the following statements is loosely expressed, but it should give you a 
 **(e)** A core allocation is a subset of Pareto optimal allocations.
 
 **(f)** Every Pareto optimal allocation is a competitive equilibrium.
+
+??? answer "Huan Zeng's answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/micro-q2-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/micro-q2-2.jpg){ loading=lazy }
 
 ## Part B
 

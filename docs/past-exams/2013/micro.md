@@ -28,6 +28,24 @@ This question is in two parts: the first concerns some basic results in microeco
 3. The convexity of the constraint set, the Slater's form of the constraint qualification and the concavity of the functions specifying the constraint; all of these in the context of the theory of finite-dimensional constrained optimization.
 4. Pontryagin's maximum principle and the Euler-Lagrange conditions in the calculus of variations.
 
+??? answer "Mateo's answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/micro-q1-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/micro-q1-2.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 3](answers/micro-q1-3.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 4](answers/micro-q1-4.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 5](answers/micro-q1-5.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 6](answers/micro-q1-6.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 7](answers/micro-q1-7.jpg){ loading=lazy }
+
 ### Question 2 (40 minutes)
 
 Consider a two-person, two-commodity economy in which the first person likes the second commodity twice as much as the first, and the second person half as much. Each person has only a unit amount of the one commodity that he or she does *not* prefer to the other, both commodities being universally desirable.
@@ -40,6 +58,16 @@ Consider a two-person, two-commodity economy in which the first person likes the
 6. Is this economy an example, or a counter-example, to the claim that every core allocation can be sustained as a competitive equilibrium? Justify your answer.
 7. Consider an alternative distribution of property rights in which each person owns a unit amount of the one commodity that he or she prefers to the other. Show the changes that are effected in the set of (a) Pareto optimal and (b) core allocations. Specify whether the set of competitive equilibria in this economy can be ranked on the basis of the amount of trade that is effected.
 
+??? answer "Mateo's answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/micro-q2-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/micro-q2-2.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 3](answers/micro-q2-3.jpg){ loading=lazy }
+
 ## Part II
 
 ### Question 3 (20 minutes)
@@ -51,6 +79,12 @@ Prove the following lemma. If $\langle \{1, 2\}, (A_1, A_2), (u_1, u_2) \rangle$
 $$\max_{y \in A_2} \min_{x \in A_1} u_2(x, y) = -\min_{y \in A_2} \max_{x \in A_1} u_1(x, y).$$
 
 Furthermore, $y \in A_2$ solves the problem $\max_{y \in A_2} \min_{x \in A_1} u_2(x, y)$ if and only if it solves the problem $\min_{y \in A_2} \max_{x \in A_1} u_1(x, y)$.
+
+??? answer "Mateo's answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/micro-q3-1.jpg){ loading=lazy }
 
 ### Question 4 (30 minutes)
 
@@ -65,6 +99,16 @@ The game is played as follows. First the principal offers a wage contract to the
 **(c)** Show that if $Q'(0) > P(1)$, then in equilibrium $w_0^* = w_1^* = 0$ and the agent chooses zero effort.
 
 **(d)** Show that if $Q'(0) \le P(1)$, then in equilibrium $0 = w_0^* < w_1^* < 1$ and the equilibrium effort of the agent is positive.
+
+??? answer "Mateo's answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/micro-q4-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/micro-q4-2.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 3](answers/micro-q4-3.jpg){ loading=lazy }
 
 ### Question 5 (30 minutes)
 
@@ -84,6 +128,14 @@ The timing of the game is as follows:
 
 **(b)** Characterize an equilibrium.
 
+??? answer "Mateo's answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/micro-q5-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/micro-q5-2.jpg){ loading=lazy }
+
 ## Part III
 
 ### Question 6 (50 minutes)
@@ -100,6 +152,18 @@ Consider an expected-profit maximizing monopoly insurer in a market with two typ
 
 **(e)** Is the objective function of the monopoly implementable by a mechanism? Explain.
 
+??? answer "Mateo's answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/micro-q6-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/micro-q6-2.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 3](answers/micro-q6-3.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 4](answers/micro-q6-4.jpg){ loading=lazy }
+
 ### Question 7 (30 minutes)
 
 For each of the following statements either prove it or give a counter-example:
@@ -107,3 +171,13 @@ For each of the following statements either prove it or give a counter-example:
 **(a)** Let $X = (x_*, x^*)$ be an interval in the real line and denote by $\Delta(X)$ the set of simple probability distributions on $X$. Consider a preference relation $\succcurlyeq$ on $\Delta(X)$ that satisfies the axioms of expected utility theory. If $\succcurlyeq$ displays monotonicity with respect to first-order stochastic dominance and risk aversion then, for all $p \in \Delta(X)$, the certainty equivalent of $p$ exists and is unique.
 
 **(b)** Consider a principal-agent problem with moral hazard. Suppose that both the principal and the agent are risk averse to the same degree; then the optimal incentive contract is first-best Pareto efficient.
+
+??? answer "Mateo's answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/micro-q7-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/micro-q7-2.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 3](answers/micro-q7-3.jpg){ loading=lazy }

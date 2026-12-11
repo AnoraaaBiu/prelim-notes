@@ -27,6 +27,12 @@ Each of the following statements is true or false. If true, provide a proof; and
 
 **(e)** Every core allocation of a finite exchange economy can be sustained as a competitive equilibrium.
 
+??? answer "Qingyang Han's answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/micro-q1-1.jpg){ loading=lazy }
+
 ### Question 2 (30 minutes)
 
 **(a)** Consider the statement that "general equilibrium theory is simply an exercise in the manipulation of convex sets" by explicating the following points:
@@ -37,6 +43,14 @@ Each of the following statements is true or false. If true, provide a proof; and
 4. Simple examples that illustrate the necessity of the convexity assumption for the particular results in general equilibrium theory that do require it.
 
 **(b)** In *The Theory of Value*, Debreu presents a set of conditions under which a preference relation can be represented by a utility function. Explain what such a result means. In particular, can *incomplete* and *non-transitive* preference relations be *represented* by a utility function? In giving reasons for your answer, include precise definitions of the italicized terms. Draw the relevance, briefly and sharply, of Debreu's result to basic results in the theory of general economic equilibrium.
+
+??? answer "Qingyang Han's answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/micro-q2-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/micro-q2-2.jpg){ loading=lazy }
 
 ## Part B
 

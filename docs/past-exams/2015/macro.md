@@ -73,6 +73,14 @@ Answer the following questions in a few paragraphs each including some algebra:
 
 **d)** [5] Explain how rigid wages give rise to an upward-sloping aggregate supply curve in Keynes's model of the economy. Illustrate your explanation using a graph of the labor market.
 
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-q1-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/macro-q1-2.jpg){ loading=lazy }
+
 ### II.2) [25] Financial Imperfections and Interest Rates
 
 Formulate a simple two-period macroeconomic model with two sectors: (i) borrowers who face financial constraints as in Holmstrom-Tirole, and (ii) savers who have log period utility in period 0 and linear utility in period 1.
@@ -129,6 +137,12 @@ In part III, there are two questions and each has parts. All parts have equal va
 
 **(d)** Fama described one version of the efficient markets hypothesis as implying that ‘all public information' is ‘fully reflected' in market prices. He was, however, not very clear about the definitions of ‘all public information' and ‘fully reflected.' Discuss this notion of efficient markets and some of the complications or subtleties involved in formalizing this hypothesis. In practice, mathematicians and economists earn great rewards for proving theorems that hold under standard axioms. Is this a violation of the efficient markets hypothesis?
 
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-q2-1.jpg){ loading=lazy }
+
 ### Question 2 (Do all parts)
 
 Take an economy in which there are a large number of identical consumers that each receive a quarterly endowment of the sole consumption good in the economy. The endowment has an aggregate component, $x_t$, and an idiosyncratic component, $z_t$. The income of the $i^{th}$ consumer is,
@@ -158,6 +172,12 @@ Describe consumption behavior that is optimal under these beliefs.
 **(e)** Continuing from the previous part, suppose that a statistical agency in this economy could compute and inform all agents of aggregate income in each period before the consumers make their consumption and saving decisions; this informs the agents of the value of the separate component of income. The statistical agency has costs, however, that would be paid for by each agent paying a tax of $\tau y_t$ each period.
 
 Discuss for what values of $\tau$ an optimizing consumer would be better off if the statistical agency exists. That is, what share of income would consumers rationally give up each period in order to be able to better smooth consumption in this economy?
+
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-q3-1.jpg){ loading=lazy }
 
 [^1]: This follows the approach elaborated in Carroll, Slacalek, and Sommer (2012).
 [^2]: It must be noted that Aydin's evidence for this proposition seems weak. The figure cited as proof does not appear to me to exhibit any robust evidence of a tendency to decumulate. But, your task is to evaluate whether the proposition as stated is consistent with the model.

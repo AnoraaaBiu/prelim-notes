@@ -97,6 +97,16 @@ $$\mathfrak{r} - \kappa = \rho^{-1}(\mathsf{r} - \vartheta) + \left(\frac{\rho +
 
 and *explain how this result relates to the results retained earlier.* Comment, in particular, on the role that our assumption that the consumer has no labor income plays in obtaining the conclusion (hint: What further effect of interest rates is omitted when the consumer has no labor income?)
 
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-q1-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/macro-q1-2.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 3](answers/macro-q1-3.jpg){ loading=lazy }
+
 [^1]: Note the subtlety that the subscriptless version of a logarithmic return, e.g. $\mathbf{r}$, is *not* equal to the mean: $\mathbb{E}_t[\mathbf{r}_{t+1}] = \mathbf{r} - \sigma_{\mathbf{r}}^2/2$.
 [^2]: The bold font is used for the risky return and the narrow font for the safe return.
 
@@ -124,6 +134,18 @@ What would he obtain for the coefficient $\alpha_1$? Explain why, and discuss wh
 
 **5.** Now suppose that the buffer stock consumers who populate this economy have sticky expectations rather than rational expectations, and the economy is subject to transitory aggregate shocks like in the sticky expectations economy as well as permanent shocks to growth as above. Explain how the econometrician's estimate of $\alpha_1$ is likely to depend on the sample size and the precision with which it is possible to measure permanent components versus transitory components of income growth.
 
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-q2-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/macro-q2-2.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 3](answers/macro-q2-3.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 4](answers/macro-q2-4.jpg){ loading=lazy }
+
 ### Short Analytical Question
 
 **Risk Aversion of the Value Function.** Consider an infinite-horizon consumption optimization problem under uncertainty for a consumer solving a time-separable intertemporal optimization problem of the form
@@ -137,6 +159,12 @@ where the utility function is $\mathrm{u}(\bullet) = (1 - \rho)\,\bullet^{1-\rho
 $$\left(\frac{-\mathrm{v}''(m_t)c_t}{\mathrm{v}'(m_t)}\right) = \rho\,\mathrm{c}'(m_t) \tag{11}$$
 
 **2.** Explain why this definition suggests that consumers with lower market resource ratios $m_t$ can be expected to be willing to spend more of their budgets on actuarially fair insurance. Explain the intuition carefully.
+
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-q3-1.jpg){ loading=lazy }
 
 ### References
 
@@ -160,6 +188,12 @@ Do either part III.1 or III.2 and everyone does III.3.
 
 **1.3** A 25 percent rise or fall in the exchange value between the currencies of two advanced economies is a rare event. True/False explain.
 
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-q4-1.jpg){ loading=lazy }
+
 ### Part III.2
 
 [Do either this part or part III.1].
@@ -169,6 +203,12 @@ Do either part III.1 or III.2 and everyone does III.3.
 **2.2** Explain in general terms what economists mean by the 'efficient markets hypothesis' as the term applies to financial markets.
 
 **2.3** True/False and briefly explain. In most economies over the last 20 years, the prices of most consumer goods have changed at about the same rate as the general level of CPI inflation.
+
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-q5-1.jpg){ loading=lazy }
 
 ### Part III.3
 
@@ -251,3 +291,13 @@ At time 1, the OFI maximizes net proceeds taking $v$ (defined above) as given. I
 **Question.** Either prove or attempt to explain why this economy can exhibit equilibria in which the banks sell the households 'too many liquid (safe) claims.' That is, a social planner would have the banks sell fewer safe claims. [Hint: consider in particular the case when the share of safe bonds in bank financing is at the upper bound, $m^*$. Also consider whether the banks in the maximization in (1.5) take into account the effects discussed in (1.8).]
 
 This problem was derived from, 'Monetary Policy as Financial-Stability Regulation,' by Jeremy C. Stein.
+
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-q6-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/macro-q6-2.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 3](answers/macro-q6-3.jpg){ loading=lazy }

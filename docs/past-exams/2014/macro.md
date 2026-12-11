@@ -80,6 +80,18 @@ Does the GDP growth rate increase or decrease with the share of government debt 
 
 **1.6)** Following the Great Recession there have been debates between economists who think that it is important to implement fiscal consolidations early to stop the increase in government debt and economists who think that early fiscal consolidation is harmful. Which view do you think is more supported by this model? Explain why. What do you think is missing from the model to support the other view? [Give a heuristic answer—you are not asked to provide a full-fledged welfare analysis of a fiscal consolidation.]
 
+??? answer "Yusuf Suha's answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-q1-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/macro-q1-2.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 3](answers/macro-q1-3.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 4](answers/macro-q1-4.jpg){ loading=lazy }
+
 ## Question 2
 
 ### 2.1) [30] Short Questions
@@ -89,6 +101,14 @@ Answer the following questions in a few paragraphs each including some algebra:
 - **a)** [10] What is the Friedman rule? Explain the intuition behind it. Why is the Friedman rule not useful for monetary policy in practice?
 - **b)** [10] What are the two main equilibrium conditions of the New Keynesian framework? Explain the intuition behind them. Do the two conditions fully describe the dynamics of a New Keynesian economy?
 - **c)** [10] What is a matching function in labor search models? Define its inputs and output. What properties does the matching function satisfy if there are "thick market effects" in the labor market? What if there are "crowding effects"? Explain the intuition.
+
+??? answer "Yusuf Suha's answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-q2-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/macro-q2-2.jpg){ loading=lazy }
 
 ### 2.2) [50] Wage Externalities and Bailouts
 
@@ -113,6 +133,14 @@ Due to a commitment problem, it is not possible for financiers to borrow from ho
 **g)** If financiers expect the government to behave as you described in e) so that $T \ge 0$, then describe the optimal investment choices of financiers in period 0 as a function of $A$ and $p$. Interpret any differences from your answer in f).
 
 **h)** If the government can credibly commit not to provide any bailouts, should it do so? How will this affect the investment choices of financiers?
+
+??? answer "Yusuf Suha's answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-q3-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/macro-q3-2.jpg){ loading=lazy }
 
 ## Question 3
 
@@ -143,6 +171,14 @@ $G$, $T$, $M$, $P$, and $\pi^e$ are exogenous.
 
 **D.** How does the answer to Part B change if the nominal interest rate is close to zero before the increase in $T$? Prove your answer mathematically *or* explain the result by showing how the IS and LM curves shift. Here, assume as in Part B that the central bank holds the money supply constant.
 
+??? answer "Yusuf Suha's answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-q4-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/macro-q4-2.jpg){ loading=lazy }
+
 ### Section 3.2
 
 Consider the textbook Solow growth model. Let $s$ be the saving rate, $n$ the population growth rate, and $d$ the depreciation rate. Assume the aggregate production function is $Y = F(K, EL)$, where the $E$ is the efficiency of labor, which has a growth rate of $g$. Assume capital and labor are paid their marginal products.
@@ -162,3 +198,13 @@ In Parts A, B, and C, assume that the production function exhibits constant retu
 Derive numbers for the marginal product of capital and the depreciation rate. Show your calculations.
 
 **D.** Assume that, initially, the facts in Part C hold and that $g = 1\%$ and $n = 2\%$. Also, assume that the aggregate production function is Cobb-Douglas. If $n$ falls from 2% to 1%, what happens to the steady-state MPK? Derive a numerical answer.
+
+??? answer "Yusuf Suha's answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-q5-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/macro-q5-2.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 3](answers/macro-q5-3.jpg){ loading=lazy }
