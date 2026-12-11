@@ -1,5 +1,5 @@
-// Under every question: each person's answer opens on its own button, and each answer
-// has its own comment thread (one GitHub issue per answer, via utterances).
+// Under every question: each person's answer opens on its own button, and that answer's
+// comments show beside it as side notes (one GitHub issue per answer, via utterances).
 // Answers are written in the page source as:  ??? answer "Anora's answer"
 document$.subscribe(function () {
   var config = document.getElementById("qthreads-config");
@@ -18,13 +18,25 @@ document$.subscribe(function () {
     .filter(function (h) { return !skip.test(title(h)); });
   var pageTitle = article.querySelector("h1") ? title(article.querySelector("h1")) : document.title;
 
-  function commentBox(term) {
-    var box = document.createElement("details");
-    box.className = "acomments";
-    box.innerHTML = "<summary>Comments on this answer</summary><div class=\"acomments-body\"></div>";
-    box.addEventListener("toggle", function () {
-      if (!box.open || box.getAttribute("data-loaded")) return;
-      box.setAttribute("data-loaded", "1");
+  // Comments sit beside the answer as side notes, and load when the answer is opened.
+  function addSideNotes(answer, term) {
+    var summary = answer.querySelector("summary");
+    var wrap = document.createElement("div");
+    wrap.className = "answer-wrap";
+    var main = document.createElement("div");
+    main.className = "answer-main";
+    Array.prototype.slice.call(answer.childNodes).forEach(function (n) {
+      if (n !== summary) main.appendChild(n);
+    });
+    var notes = document.createElement("aside");
+    notes.className = "answer-notes";
+    notes.innerHTML = "<div class=\"answer-notes-title\">Comments on this answer</div><div class=\"answer-notes-body\"></div>";
+    wrap.appendChild(main);
+    wrap.appendChild(notes);
+    answer.appendChild(wrap);
+    function load() {
+      if (!answer.open || answer.getAttribute("data-loaded")) return;
+      answer.setAttribute("data-loaded", "1");
       var s = document.createElement("script");
       s.src = "https://utteranc.es/client.js";
       s.setAttribute("repo", repo);
@@ -33,9 +45,10 @@ document$.subscribe(function () {
       s.setAttribute("theme", "github-light");
       s.setAttribute("crossorigin", "anonymous");
       s.async = true;
-      box.querySelector(".acomments-body").appendChild(s);
-    });
-    return box;
+      notes.querySelector(".answer-notes-body").appendChild(s);
+    }
+    answer.addEventListener("toggle", load);
+    load();
   }
 
   heads.forEach(function (h, i) {
@@ -58,7 +71,7 @@ document$.subscribe(function () {
 
     answers.forEach(function (a) {
       var who = title(a.querySelector("summary"));
-      a.appendChild(commentBox(qname + " · " + who));
+      addSideNotes(a, qname + " · " + who);
     });
 
     var foot = document.createElement("p");
