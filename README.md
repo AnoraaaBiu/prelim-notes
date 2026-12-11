@@ -6,7 +6,7 @@ Site: https://anoraaabiu.github.io/prelim-notes/
 
 ## Layout
 
-- `docs/past-exams/`: one folder per year, one page per subject, e.g. `docs/past-exams/2025/micro.md`. The table in `docs/past-exams/index.md` links to each page.
+- `docs/past-exams/`: one folder per year, one page per subject, e.g. `docs/past-exams/2025/micro.md`. The table on the front page, `docs/index.md`, links to each page.
 
 ## Exam page template
 

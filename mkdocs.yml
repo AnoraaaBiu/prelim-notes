@@ -50,8 +50,7 @@ extra_css:
   - stylesheets/extra.css
 
 nav:
-  - Home: index.md
-  - Past exams: past-exams/index.md
+  - Past exams: index.md
 
 extra:
   generator: false
