@@ -101,7 +101,7 @@ body { color: var(--gh-fg); }
   body.qa-margins .md-typeset .answer-wrap { display: block; }
   body.qa-margins .md-typeset .answer-notes {
     position: absolute; right: -14rem; width: 12.6rem;
-    margin: 0.6em 0 0; padding: 0 0 0 0.7rem; border-top: none; border-left: 1px solid var(--gh-border);
+    margin: 0; padding: 0 0 0 0.7rem; border-top: none; border-left: 1px solid var(--gh-border);
     font-size: 0.66rem; line-height: 1.45; color: var(--gh-fg);
   }
   body.qa-margins .md-typeset .answer-notes .qa-comment { margin-bottom: 0.7em; }

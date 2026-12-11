@@ -205,8 +205,14 @@ document$.subscribe(function () {
       var gap = 16, last = -Infinity;
       all.forEach(function (n) {
         if (!n.offsetParent) return; // its answer is closed
+        // Line the "Comments" heading up with the answer's own title row.
         var top = n.getBoundingClientRect().top;
-        if (top < last + gap) n.style.marginTop = (last + gap - top) + "px";
+        var summary = n.closest("details").querySelector("summary");
+        var head = n.querySelector(".answer-notes-title").getBoundingClientRect();
+        var s = summary.getBoundingClientRect();
+        var want = s.top + s.height / 2 - head.height / 2 - (head.top - top);
+        if (want < last + gap) want = last + gap;
+        n.style.marginTop = (want - top) + "px";
         last = n.getBoundingClientRect().bottom;
       });
       var bottom = article.getBoundingClientRect().bottom;
@@ -239,7 +245,7 @@ document$.subscribe(function () {
   // ---------- one question ----------
   function buildAnswer(a, unit) {
     var d = el("details", "answer qa-db");
-    d.appendChild(el("summary", "", a.name + "'s answer"));
+    d.appendChild(el("summary", "", String(a.name).replace(/['’]s answer$/i, "") + "'s answer"));
     var w = wrapAnswer(d, a.id);
     var body = el("div", "qa-body");
     renderInto(body, a.body);
