@@ -58,5 +58,5 @@ extra:
   # Answers and comments are stored in Supabase (see supabase/schema.sql).
   # Both values are public by design; the database rules decide who may write.
   supabase_url: "https://zpcxlxbhgyalhwvnzcut.supabase.co"
-  supabase_key: ""
+  supabase_key: "sb_publishable_BbIdpbiXo6zLc67-b0P9NQ_I0VS46aJ"
   admin_github_id: "134399070"  # AnoraaaBiu, who can remove any answer or comment
