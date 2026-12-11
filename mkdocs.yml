@@ -1,7 +1,10 @@
 site_name: JHU Econ PhD Prelim Notes
 site_description: Study notes for the Johns Hopkins economics PhD first-year prelim exams
 site_author: Anora Wu
-# site_url: set this when GitHub Pages is turned on
+site_url: https://anoraaabiu.github.io/jhu-econ-prelim-notes/
+repo_url: https://github.com/AnoraaaBiu/jhu-econ-prelim-notes
+repo_name: jhu-econ-prelim-notes
+edit_uri: edit/main/docs/
 
 theme:
   name: material
@@ -15,6 +18,7 @@ theme:
     - search.suggest
     - content.code.copy
     - toc.follow
+    - content.action.edit
   palette:
     - media: "(prefers-color-scheme: light)"
       scheme: default

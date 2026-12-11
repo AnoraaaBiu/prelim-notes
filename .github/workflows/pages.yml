@@ -29,11 +29,12 @@ jobs:
         with:
           path: site
 
-  # Publishes only after GitHub Pages is turned on (Settings > Pages > Source: GitHub Actions)
-  # and the repository is public, which free GitHub accounts need for Pages.
+  # Publishes only once GitHub Pages is on (Settings > Pages > Source: GitHub Actions)
+  # and the repository variable PUBLISH_SITE is set to true
+  # (Settings > Secrets and variables > Actions > Variables).
   deploy:
     needs: build
-    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && !github.event.repository.private
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && vars.PUBLISH_SITE == 'true'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
