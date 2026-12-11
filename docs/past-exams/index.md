@@ -12,6 +12,6 @@ Comprehensive exams by year. The exam text was typed up from the original PDFs; 
 | 2018 | [Micro](2018/micro.md) | [Macro](2018/macro.md) |  |
 | 2017 | [Micro](2017/micro.md) | [Macro](2017/macro.md) |  |
 | 2016 | [Micro](2016/micro.md) | [Macro](2016/macro.md) |  |
-| 2015 | [Micro](2015/micro.md) |  |  |
+| 2015 | [Micro](2015/micro.md) | [Macro](2015/macro.md), [Macro (W)](2015/macro-w.md) |  |
 | 2014 | [Micro](2014/micro.md) |  |  |
 | 2013 | [Micro](2013/micro.md) |  |  |
