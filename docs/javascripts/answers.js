@@ -10,6 +10,7 @@ document$.subscribe(function () {
   var article = document.querySelector("article.md-content__inner");
   if (!config || !article || article.getAttribute("data-answers")) return;
   article.setAttribute("data-answers", "1");
+  document.body.classList.add("qa-margins");
 
   var pagePath = config.getAttribute("data-page");
   var sbUrl = config.getAttribute("data-supabase-url");
@@ -170,19 +171,52 @@ document$.subscribe(function () {
       body.appendChild(item);
     });
     if (user) {
-      body.appendChild(editor({
-        small: true, placeholder: "Add a comment", saveLabel: "Comment",
-        onSave: function (text) {
-          return result(db.from("comments").insert({ page: pagePath, answer: ref, body: text })).then(function (err) {
-            if (!err) reload();
-            return err;
-          });
-        }
-      }));
+      var add = button("Add a comment", "qa-link", function () {
+        add.replaceWith(editor({
+          small: true, placeholder: "Add a comment", saveLabel: "Comment",
+          onCancel: function () { fillNotes(notes, ref); layoutNotes(); },
+          onSave: function (text) {
+            return result(db.from("comments").insert({ page: pagePath, answer: ref, body: text })).then(function (err) {
+              if (!err) reload();
+              return err;
+            });
+          }
+        }));
+        layoutNotes();
+      });
+      body.appendChild(add);
     } else {
       body.appendChild(signInPrompt("to comment."));
     }
   }
+
+  // ---------- margin notes ----------
+  // On wide screens each answer's comments sit in the page's right margin, level with
+  // the answer. When two open answers' notes would overlap, the lower one moves down.
+  var wideQuery = window.matchMedia("(min-width: 76.25em)");
+  var layoutTimer = null;
+  function layoutNotes() {
+    clearTimeout(layoutTimer);
+    layoutTimer = setTimeout(function () {
+      var all = Array.prototype.slice.call(article.querySelectorAll(".answer-notes"));
+      all.forEach(function (n) { n.style.marginTop = ""; });
+      article.style.minHeight = "";
+      if (!wideQuery.matches) return;
+      var gap = 16, last = -Infinity;
+      all.forEach(function (n) {
+        if (!n.offsetParent) return; // its answer is closed
+        var top = n.getBoundingClientRect().top;
+        if (top < last + gap) n.style.marginTop = (last + gap - top) + "px";
+        last = n.getBoundingClientRect().bottom;
+      });
+      var bottom = article.getBoundingClientRect().bottom;
+      if (last > bottom) article.style.minHeight = (article.offsetHeight + last - bottom + gap) + "px";
+    }, 30);
+  }
+  wideQuery.addEventListener ? wideQuery.addEventListener("change", layoutNotes) : wideQuery.addListener(layoutNotes);
+  window.addEventListener("resize", layoutNotes);
+  article.addEventListener("toggle", layoutNotes, true);
+  if (window.ResizeObserver) new ResizeObserver(layoutNotes).observe(article);
 
   // Wrap an answer so its comments show beside it.
   function wrapAnswer(answer, ref) {
@@ -191,10 +225,12 @@ document$.subscribe(function () {
     var main = el("div", "answer-main");
     Array.prototype.slice.call(answer.childNodes).forEach(function (n) { if (n !== summary) main.appendChild(n); });
     var notes = el("aside", "answer-notes");
-    notes.appendChild(el("div", "answer-notes-title", "Comments on this answer"));
+    notes.appendChild(el("div", "answer-notes-title", "Comments"));
     notes.appendChild(el("div", "answer-notes-body"));
-    wrap.appendChild(main);
+    // The notes come first so that, in the margin, they start level with the answer.
     wrap.appendChild(notes);
+    wrap.appendChild(main);
+    if (window.ResizeObserver) new ResizeObserver(layoutNotes).observe(notes);
     answer.appendChild(wrap);
     answer.setAttribute("data-ref", ref);
     return { answer: answer, main: main, notes: notes, ref: ref };
@@ -283,7 +319,7 @@ document$.subscribe(function () {
     after.insertAdjacentElement("afterend", foot);
   }
 
-  function drawAll() { units.forEach(drawUnit); }
+  function drawAll() { units.forEach(drawUnit); layoutNotes(); }
 
   function reload() {
     if (!db) { drawAll(); return Promise.resolve(); }

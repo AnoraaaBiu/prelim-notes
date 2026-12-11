@@ -81,17 +81,30 @@ body { color: var(--gh-fg); }
 
 /* Answers: one button per person; that answer's comments sit beside it as side notes */
 .md-typeset details.answer > summary { font-weight: 600; }
-.md-typeset .answer-wrap { display: grid; grid-template-columns: minmax(0, 1fr) 17rem; gap: 1.2rem; }
+.md-typeset .answer-wrap { display: flex; flex-direction: column; }
 .md-typeset .answer-main { min-width: 0; }
+/* Narrow screens: comments sit under the answer */
 .md-typeset .answer-notes {
-  border-left: 1px solid var(--gh-border);
-  padding-left: 0.9rem; margin: 0.6em 0; font-size: 0.72rem;
+  order: 2; border-top: 1px solid var(--gh-border);
+  margin: 0.4em 0 0.8em; padding-top: 0.6em; font-size: 0.68rem; color: var(--gh-muted);
 }
-.md-typeset .answer-notes-title { font-weight: 600; color: var(--gh-muted); margin-bottom: 0.3em; }
+.md-typeset .answer-notes-title { font-weight: 600; margin-bottom: 0.3em; }
+.md-typeset .answer-notes .qa-comment { color: var(--gh-fg); }
 .md-typeset .answer-notes .utterances { max-width: 100%; }
-@media screen and (max-width: 60em) {
-  .md-typeset .answer-wrap { grid-template-columns: minmax(0, 1fr); }
-  .md-typeset .answer-notes { border-left: none; border-top: 1px solid var(--gh-border); padding-left: 0; padding-top: 0.6em; }
+/* Wide screens: comments move into the page's right margin, level with the answer,
+   like a margin note in a book. The contents list on the right makes room for them. */
+@media screen and (min-width: 76.25em) {
+  body.qa-margins .md-sidebar--secondary { display: none; }
+  body.qa-margins .md-content__inner { position: relative; margin-right: 15.5rem; }
+  body.qa-margins .md-typeset details.answer { position: static; }
+  body.qa-margins .md-typeset .answer-wrap { display: block; }
+  body.qa-margins .md-typeset .answer-notes {
+    position: absolute; right: -14.7rem; width: 13.4rem;
+    margin: 0.6em 0 0; padding: 0; border-top: none; font-size: 0.64rem; line-height: 1.45;
+  }
+  body.qa-margins .md-typeset .answer-notes .qa-comment { margin-bottom: 0.7em; }
+  body.qa-margins .md-typeset .answer-notes .qa-editor { padding: 0.3em; margin: 0.3em 0; }
+  body.qa-margins .md-typeset .answer-notes .qa-text { font-size: 0.66rem; }
 }
 .md-typeset .answers-foot { font-size: 0.75rem; color: var(--gh-muted); margin: 0.6em 0 1.6em; }
 
