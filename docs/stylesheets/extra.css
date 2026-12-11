@@ -95,14 +95,20 @@ body { color: var(--gh-fg); }
    like a margin note in a book. The contents list on the right makes room for them. */
 @media screen and (min-width: 76.25em) {
   body.qa-margins .md-sidebar--secondary { display: none; }
-  body.qa-margins .md-content__inner { position: relative; margin-right: 15.5rem; }
+  /* !important: Material's own rule for this margin is more specific than ours */
+  body.qa-margins .md-content__inner { position: relative; margin-right: 15rem !important; }
   body.qa-margins .md-typeset details.answer { position: static; }
   body.qa-margins .md-typeset .answer-wrap { display: block; }
   body.qa-margins .md-typeset .answer-notes {
-    position: absolute; right: -14.7rem; width: 13.4rem;
-    margin: 0.6em 0 0; padding: 0; border-top: none; font-size: 0.64rem; line-height: 1.45;
+    position: absolute; right: -14rem; width: 12.6rem;
+    margin: 0.6em 0 0; padding: 0 0 0 0.7rem; border-top: none; border-left: 1px solid var(--gh-border);
+    font-size: 0.66rem; line-height: 1.45; color: var(--gh-fg);
   }
   body.qa-margins .md-typeset .answer-notes .qa-comment { margin-bottom: 0.7em; }
+  body.qa-margins .md-typeset .answer-notes .answer-notes-title { color: var(--gh-fg); }
+  body.qa-margins .md-typeset .answer-notes .qa-empty,
+  body.qa-margins .md-typeset .answer-notes .qa-meta,
+  body.qa-margins .md-typeset .answer-notes .qa-link { color: #424a53; }
   body.qa-margins .md-typeset .answer-notes .qa-editor { padding: 0.3em; margin: 0.3em 0; }
   body.qa-margins .md-typeset .answer-notes .qa-text { font-size: 0.66rem; }
 }
