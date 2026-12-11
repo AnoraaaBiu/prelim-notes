@@ -35,7 +35,9 @@ $$
 `comments: true` turns on the answer features for the page:
 
 - Each `??? answer "Name's answer"` block under a question becomes a button that opens that person's answer.
-- When an answer is opened, its comments show beside it as side notes. Each answer's comments are stored as their own GitHub issue (via the utterances app installed on this repository), so comments belong to an answer, not to the question.
-- Under each question there is an "Add your answer" link that opens the page source on GitHub. Add a new `??? answer` block under the question; people without write access get a pull request for the owner to merge.
+- Under each question, **Add your answer** opens a writing box right on the page, with a live preview of Markdown and math. Anyone can read; writing needs a GitHub sign-in. Each answer becomes its own button.
+- When an answer is opened, its comments show beside it as side notes, with a box to add one. Comments belong to an answer, not to the question.
+- People can edit or delete their own answers and delete their own comments. The site owner (`admin_github_id` in `mkdocs.yml`) can delete anyone's.
+- Answers and comments written on the page are stored in Supabase. The tables and access rules are in `supabase/schema.sql`; the project URL and public key go in `extra` in `mkdocs.yml`.
 
 Commit to `main` and the site updates in a minute or two. These are student materials, not official solutions.

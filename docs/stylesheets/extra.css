@@ -94,3 +94,23 @@ body { color: var(--gh-fg); }
   .md-typeset .answer-notes { border-left: none; border-top: 1px solid var(--gh-border); padding-left: 0; padding-top: 0.6em; }
 }
 .md-typeset .answers-foot { font-size: 0.75rem; color: var(--gh-muted); margin: 0.6em 0 1.6em; }
+
+/* Writing answers and comments on the page */
+.md-typeset .qa-btn { font: inherit; font-size: 0.72rem; color: var(--gh-fg); background: var(--gh-subtle); border: 1px solid var(--gh-border); border-radius: 6px; padding: 0.25em 0.8em; cursor: pointer; }
+.md-typeset .qa-btn:hover { background: #eaeef2; }
+.md-typeset .qa-btn--primary { background: var(--gh-fg); color: #ffffff; border-color: var(--gh-fg); }
+.md-typeset .qa-btn--primary:hover { background: #000000; }
+.md-typeset .qa-btn[disabled] { opacity: 0.6; cursor: default; }
+.md-typeset .qa-link { background: none; border: none; padding: 0; color: var(--gh-muted); text-decoration: underline; cursor: pointer; font: inherit; }
+.md-typeset .qa-editor { border: 1px solid var(--gh-border); border-radius: 6px; padding: 0.6em; margin: 0.6em 0; background: #ffffff; }
+.md-typeset .qa-editor--small { padding: 0.4em; }
+.md-typeset .qa-name, .md-typeset .qa-text { display: block; width: 100%; box-sizing: border-box; font: inherit; font-size: 0.75rem; color: var(--gh-fg); border: 1px solid var(--gh-border); border-radius: 6px; padding: 0.4em 0.5em; margin-bottom: 0.4em; }
+.md-typeset .qa-text { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; resize: vertical; }
+.md-typeset .qa-preview { border-top: 1px dashed var(--gh-border); margin: 0.2em 0 0.6em; padding-top: 0.4em; }
+.md-typeset .qa-row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5em; }
+.md-typeset .qa-msg, .md-typeset .qa-hint, .md-typeset .qa-empty, .md-typeset .qa-signin { font-size: 0.7rem; color: var(--gh-muted); }
+.md-typeset .qa-hint { margin-left: auto; }
+.md-typeset .qa-comment { margin-bottom: 0.8em; }
+.md-typeset .qa-meta { font-size: 0.68rem; color: var(--gh-muted); margin: 0 0 0.2em; }
+.md-typeset .qa-comment .qa-body p { margin: 0.2em 0; }
+.md-typeset .qa-credit { margin-top: 1em; }

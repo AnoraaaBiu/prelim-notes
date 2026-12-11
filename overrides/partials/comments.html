@@ -1,5 +1,7 @@
 {% if page.meta.comments %}
   <div id="qthreads-config" hidden
-       data-repo="AnoraaaBiu/jhu-econ-prelim-notes"
-       data-edit="https://github.com/AnoraaaBiu/jhu-econ-prelim-notes/edit/main/docs/{{ page.file.src_uri }}"></div>
+       data-page="{{ page.file.src_uri }}"
+       data-supabase-url="{{ config.extra.supabase_url or '' }}"
+       data-supabase-key="{{ config.extra.supabase_key or '' }}"
+       data-admin="{{ config.extra.admin_github_id or '' }}"></div>
 {% endif %}
