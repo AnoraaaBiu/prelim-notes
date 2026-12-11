@@ -74,3 +74,7 @@ body { color: var(--gh-fg); }
 
 /* Let long displayed equations scroll instead of overflowing on phones */
 .md-typeset .arithmatex { overflow-x: auto; overflow-y: hidden; }
+
+/* Collapsible answers: plain, no icon color */
+.md-typeset details.note > summary::before { background-color: var(--gh-fg) !important; }
+.utterances { max-width: 100%; }

@@ -7,6 +7,7 @@ repo_name: jhu-econ-prelim-notes
 
 theme:
   name: material
+  custom_dir: overrides
   language: en
   font: false
   features:
@@ -46,12 +47,7 @@ extra_css:
 
 nav:
   - Home: index.md
-  - Past exams:
-      - past-exams/index.md
-      - Macro I: past-exams/macro-1.md
-      - Statistics: past-exams/statistics.md
-      - Micro I Part I: past-exams/micro-1-part-1.md
-      - Micro I Part II: past-exams/micro-1-part-2.md
+  - Past exams: past-exams/index.md
   - Notes:
       - notes/index.md
       - Macro I: notes/macro-1.md
