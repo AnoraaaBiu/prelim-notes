@@ -4,34 +4,20 @@ site_author: Anora Wu
 site_url: https://anoraaabiu.github.io/jhu-econ-prelim-notes/
 repo_url: https://github.com/AnoraaaBiu/jhu-econ-prelim-notes
 repo_name: jhu-econ-prelim-notes
-edit_uri: edit/main/docs/
 
 theme:
   name: material
   language: en
+  font: false
   features:
     - navigation.tabs
-    - navigation.sections
-    - navigation.top
     - navigation.indexes
+    - navigation.top
     - search.highlight
-    - search.suggest
-    - content.code.copy
-    - toc.follow
-    - content.action.edit
   palette:
-    - media: "(prefers-color-scheme: light)"
-      scheme: default
-      primary: indigo
-      toggle:
-        icon: material/weather-night
-        name: Switch to dark mode
-    - media: "(prefers-color-scheme: dark)"
-      scheme: slate
-      primary: indigo
-      toggle:
-        icon: material/weather-sunny
-        name: Switch to light mode
+    scheme: default
+    primary: white
+    accent: black
 
 markdown_extensions:
   - admonition
@@ -72,3 +58,6 @@ nav:
       - Statistics: notes/statistics.md
       - Micro I Part I: notes/micro-1-part-1.md
       - Micro I Part II: notes/micro-1-part-2.md
+
+extra:
+  generator: false

@@ -20,7 +20,7 @@ Add it to the course page in `docs/past-exams/`, newest first, for example:
 
 Question text. Math works like $u(x)$ or $$\max_x u(x)$$.
 
-??? success "Answer"
+??? note "Answer"
     Answer text, indented four spaces.
 ```
 
