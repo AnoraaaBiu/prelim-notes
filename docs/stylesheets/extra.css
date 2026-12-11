@@ -1,0 +1,5 @@
+/* Let long displayed equations scroll instead of overflowing on phones */
+.md-typeset .arithmatex {
+  overflow-x: auto;
+  overflow-y: hidden;
+}
