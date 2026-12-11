@@ -1,11 +1,27 @@
 # JHU Econ PhD Prelim Notes
 
-Study notes for the first-year prelim exams in the Johns Hopkins economics PhD program, built as a website with [MkDocs Material](https://squidfunk.github.io/mkdocs-material/) and LaTeX math (MathJax).
+Past prelim exams for the Johns Hopkins economics PhD program, with answers written by former students, plus course notes.
 
-- `docs/` holds the notes, one Markdown file per topic, grouped by field (`micro/`, `macro/`, `metrics/`).
-- `mkdocs.yml` sets the site title, theme and menu.
-- `.github/workflows/pages.yml` builds the site on every push and publishes it with GitHub Pages once Pages is on.
+Site: https://anoraaabiu.github.io/jhu-econ-prelim-notes/
 
-See `docs/contributing.md` for how to add a note.
+## Layout
 
-These are personal study notes, not official department material.
+- `docs/past-exams/`: one page per course (Macro I, Statistics, Micro I Part I, Micro I Part II).
+- `docs/notes/`: course notes, same four courses.
+
+## Adding an exam
+
+Add it to the course page in `docs/past-exams/`, newest first, for example:
+
+```markdown
+## 2025 exam
+
+### Question 1
+
+Question text. Math works like $u(x)$ or $$\max_x u(x)$$.
+
+??? success "Answer"
+    Answer text, indented four spaces.
+```
+
+Commit to `main` and the site updates in a minute or two. These are student materials, not official solutions.
