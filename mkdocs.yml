@@ -1,9 +1,9 @@
-site_name: JHU Econ PhD Prelim Notes
+site_name: Prelim Notes
 site_description: Past prelim exams with student answers for the JHU economics PhD
 site_author: Anora Wu
-site_url: https://anoraaabiu.github.io/jhu-econ-prelim-notes/
-repo_url: https://github.com/AnoraaaBiu/jhu-econ-prelim-notes
-repo_name: jhu-econ-prelim-notes
+site_url: https://anoraaabiu.github.io/prelim-notes/
+repo_url: https://github.com/AnoraaaBiu/prelim-notes
+repo_name: prelim-notes
 
 theme:
   name: material

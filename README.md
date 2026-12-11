@@ -1,8 +1,8 @@
-# JHU Econ PhD Prelim Notes
+# Prelim Notes
 
 Past prelim exams for the Johns Hopkins economics PhD program, with answers written by former students.
 
-Site: https://anoraaabiu.github.io/jhu-econ-prelim-notes/
+Site: https://anoraaabiu.github.io/prelim-notes/
 
 ## Layout
 
