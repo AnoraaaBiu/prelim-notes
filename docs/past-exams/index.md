@@ -17,3 +17,4 @@ Comprehensive exams by year. The exam text was typed up from the original PDFs; 
 | 2013 | [Micro](2013/micro.md) | [Macro](2013/macro.md), [Macro (W)](2013/macro-w.md) |  |
 | 2012 |  | [Macro](2012/macro.md) |  |
 | 2011 |  | [Macro](2011/macro.md) |  |
+| 2010 |  | [Macro](2010/macro.md) |  |
