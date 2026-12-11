@@ -1,13 +1,13 @@
 # Past exams
 
-Comprehensive exams by year. The exam text was typed up from the original PDFs; answers are written by former students and are not official solutions. Click an answer to open it.
+Comprehensive exams by year. The exam text was typed up from the original PDFs; answers are written by former students and are not official solutions. Under every question, open Answers and discussion to post your own answer or reply to someone else's.
 
 | Year | Micro | Macro | Metrics |
 |------|-------|-------|---------|
-| 2023 | [Micro](2023/micro.md) |  |  |
-| 2022 | [Micro](2022/micro.md) |  |  |
-| 2021 | [Micro](2021/micro.md) |  |  |
-| 2020 | [Micro](2020/micro.md) |  |  |
+| 2023 | [Micro](2023/micro.md) | [Macro](2023/macro.md) |  |
+| 2022 | [Micro](2022/micro.md) | [Macro](2022/macro.md) |  |
+| 2021 | [Micro](2021/micro.md) | [Macro](2021/macro.md) |  |
+| 2020 | [Micro](2020/micro.md) | [Macro](2020/macro.md) |  |
 | 2019 | [Micro](2019/micro.md) |  |  |
 | 2018 | [Micro](2018/micro.md) |  |  |
 | 2017 | [Micro](2017/micro.md) |  |  |

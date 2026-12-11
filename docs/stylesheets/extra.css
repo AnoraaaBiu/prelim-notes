@@ -78,3 +78,9 @@ body { color: var(--gh-fg); }
 /* Collapsible answers: plain, no icon color */
 .md-typeset details.note > summary::before { background-color: var(--gh-fg) !important; }
 .utterances { max-width: 100%; }
+
+/* Answers and discussion box under each question */
+.md-typeset details.qthread { margin: 0.8em 0 1.6em; }
+.md-typeset details.qthread > summary { font-weight: 600; cursor: pointer; }
+.md-typeset .qthread-help { color: var(--gh-muted); font-size: 0.75rem; margin: 0.6em 0.8em 0; }
+.md-typeset .qthread-body { padding: 0 0.4em; }
