@@ -11,6 +11,7 @@ document$.subscribe(function () {
   if (!config || !article || article.getAttribute("data-answers")) return;
   article.setAttribute("data-answers", "1");
   document.body.classList.add("qa-margins");
+  addCollapseAll(article);
 
   var pagePath = config.getAttribute("data-page");
   var sbUrl = config.getAttribute("data-supabase-url");
@@ -448,3 +449,42 @@ document$.subscribe(function () {
     if ((next && next.id) !== (user && user.id)) { user = next; drawAll(); }
   });
 });
+
+// A small button in the bottom-right corner that closes every open answer on the page.
+// It only shows while at least one answer is open, so it never covers the page otherwise.
+function addCollapseAll(article) {
+  var old = document.querySelector(".qa-collapse-all");
+  if (old) old.remove();
+  var b = document.createElement("button");
+  b.type = "button";
+  b.className = "qa-collapse-all";
+  b.textContent = "Collapse all";
+  b.title = "Close every open answer on this page";
+  b.hidden = true;
+  document.body.appendChild(b);
+  function openAnswers() {
+    return Array.prototype.slice.call(article.querySelectorAll("details.answer[open]"));
+  }
+  function refresh() { b.hidden = openAnswers().length === 0; }
+  b.addEventListener("click", function () {
+    var open = openAnswers();
+    if (!open.length) return;
+    // keep the reader in place: if the top of the window is inside an open answer,
+    // bring that answer's title back to the top after it closes
+    var header = document.querySelector(".md-header");
+    var top = header ? header.getBoundingClientRect().bottom : 0;
+    var anchor = null;
+    open.forEach(function (d) {
+      var r = d.getBoundingClientRect();
+      if (r.top < top && r.bottom > top) anchor = d;
+    });
+    open.forEach(function (d) { d.open = false; });
+    if (anchor) {
+      var s = anchor.querySelector("summary") || anchor;
+      window.scrollBy(0, s.getBoundingClientRect().top - top - 8);
+    }
+    refresh();
+  });
+  article.addEventListener("toggle", refresh, true);
+  refresh();
+}

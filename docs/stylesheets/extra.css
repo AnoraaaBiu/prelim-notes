@@ -134,3 +134,23 @@ body { color: var(--gh-fg); }
 .md-typeset .qa-comment .qa-body p { margin: 0.2em 0; }
 .md-typeset .qa-credit { margin-top: 1em; }
 .md-typeset .qa-body img, .md-typeset .qa-preview img, .md-typeset details.answer img { max-width: 100%; height: auto; border: 1px solid var(--gh-border); border-radius: 4px; }
+
+/* Collapse-all button, bottom right */
+.qa-collapse-all {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 3;
+  padding: 0.4rem 0.8rem;
+  font: inherit;
+  font-size: 0.7rem;
+  color: var(--gh-fg);
+  background: #fff;
+  border: 1px solid var(--gh-border, #d0d7de);
+  border-radius: 2rem;
+  box-shadow: 0 1px 3px rgba(31, 35, 40, 0.12);
+  cursor: pointer;
+}
+.qa-collapse-all:hover { background: var(--gh-subtle); }
+.qa-collapse-all[hidden] { display: none; }
+@media print { .qa-collapse-all { display: none; } }
