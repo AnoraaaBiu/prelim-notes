@@ -135,7 +135,7 @@ body { color: var(--gh-fg); }
 .md-typeset .qa-credit { margin-top: 1em; }
 .md-typeset .qa-body img, .md-typeset .qa-preview img, .md-typeset details.answer img { max-width: 100%; height: auto; border: 1px solid var(--gh-border); border-radius: 4px; }
 
-/* Collapse-all button, bottom left of the text column (JS sets "left") */
+/* Collapse-all button, bottom left under the directory (JS sets "left") */
 .qa-collapse-all {
   position: fixed;
   left: 1rem;
@@ -165,4 +165,9 @@ body { color: var(--gh-fg); }
     padding-left: 0.5rem;
     margin-left: -0.5rem;
   }
+}
+
+/* Room at the end of the directory so its last years can scroll above the Collapse all button */
+@media screen and (min-width: 76.25em) {
+  .md-sidebar--primary .md-nav--primary > .md-nav__list { padding-bottom: 4rem; }
 }

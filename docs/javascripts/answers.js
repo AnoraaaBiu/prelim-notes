@@ -450,7 +450,7 @@ document$.subscribe(function () {
   });
 });
 
-// A small blue button at the bottom left of the text that closes every open answer on the page.
+// A small blue button at the bottom left, under the directory, that closes every open answer on the page.
 // It is always there on exam pages, and greyed out while no answer is open.
 function addCollapseAll(article) {
   var old = document.querySelector(".qa-collapse-all");
@@ -484,11 +484,20 @@ function addCollapseAll(article) {
     }
     refresh();
   });
-  // sit near the left edge of the text column rather than in the far corner
+  // On wide screens, sit in the empty left column under the directory, lined up with it,
+  // so it never covers the exam text. On narrow screens the directory is in the menu,
+  // so it goes to the bottom-left corner.
+  var wide = window.matchMedia("(min-width: 76.25em)");
   function place() {
-    var left = article.getBoundingClientRect().left;
-    b.style.left = Math.max(16, Math.round(left)) + "px";
+    var nav = document.querySelector(".md-sidebar--primary .md-nav--primary");
+    var left = 16;
+    if (wide.matches && nav) {
+      var r = nav.getBoundingClientRect();
+      if (r.width > 0) left = Math.round(r.left);
+    }
+    b.style.left = Math.max(16, left) + "px";
   }
+  if (wide.addEventListener) wide.addEventListener("change", place);
   window.addEventListener("resize", place);
   article.addEventListener("toggle", refresh, true);
   place();
