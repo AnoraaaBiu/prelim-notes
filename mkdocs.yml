@@ -50,7 +50,41 @@ extra_css:
   - stylesheets/extra.css
 
 nav:
-  - Past exams: index.md
+  - Past exams:
+    - index.md
+    - Micro:
+      - "2023": past-exams/2023/micro.md
+      - "2022": past-exams/2022/micro.md
+      - "2021": past-exams/2021/micro.md
+      - "2020": past-exams/2020/micro.md
+      - "2019": past-exams/2019/micro.md
+      - "2018": past-exams/2018/micro.md
+      - "2017": past-exams/2017/micro.md
+      - "2016": past-exams/2016/micro.md
+      - "2015": past-exams/2015/micro.md
+      - "2014": past-exams/2014/micro.md
+      - "2013": past-exams/2013/micro.md
+    - Macro:
+      - "2023": past-exams/2023/macro.md
+      - "2022": past-exams/2022/macro.md
+      - "2021": past-exams/2021/macro.md
+      - "2020": past-exams/2020/macro.md
+      - "2019": past-exams/2019/macro.md
+      - "2018": past-exams/2018/macro.md
+      - "2017": past-exams/2017/macro.md
+      - "2016": past-exams/2016/macro.md
+      - "2015": past-exams/2015/macro.md
+      - "2015 (January)": past-exams/2015/macro-w.md
+      - "2014": past-exams/2014/macro.md
+      - "2014 (January)": past-exams/2014/macro-w.md
+      - "2013": past-exams/2013/macro.md
+      - "2013 (February)": past-exams/2013/macro-w.md
+      - "2012": past-exams/2012/macro.md
+      - "2011": past-exams/2011/macro.md
+      - "2010": past-exams/2010/macro.md
+    - Metrics:
+      - "2024 (retake)": past-exams/2024/metrics-retake.md
+      - "2023": past-exams/2023/metrics.md
 
 extra:
   generator: false

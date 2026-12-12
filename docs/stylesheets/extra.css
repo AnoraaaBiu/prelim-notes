@@ -155,3 +155,14 @@ body { color: var(--gh-fg); }
 .qa-collapse-all:hover:not(:disabled) { background: #0860c4; border-color: #0860c4; }
 .qa-collapse-all:disabled { opacity: 0.45; cursor: default; box-shadow: none; }
 @media print { .qa-collapse-all { display: none; } }
+
+/* Left directory: subject groups, years inside, current exam marked */
+.md-nav--primary .md-nav__item--nested > .md-nav__link { color: var(--gh-fg); font-weight: 600; }
+@media screen and (min-width: 76.25em) {
+  .md-nav--primary .md-nav__link--active:not(.md-nav__container) {
+    color: #0969da !important;
+    box-shadow: inset 2px 0 0 #0969da;
+    padding-left: 0.5rem;
+    margin-left: -0.5rem;
+  }
+}
