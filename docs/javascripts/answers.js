@@ -451,7 +451,7 @@ document$.subscribe(function () {
 });
 
 // A small button in the bottom-right corner that closes every open answer on the page.
-// It only shows while at least one answer is open, so it never covers the page otherwise.
+// It is always there on exam pages, and greyed out while no answer is open.
 function addCollapseAll(article) {
   var old = document.querySelector(".qa-collapse-all");
   if (old) old.remove();
@@ -460,12 +460,11 @@ function addCollapseAll(article) {
   b.className = "qa-collapse-all";
   b.textContent = "Collapse all";
   b.title = "Close every open answer on this page";
-  b.hidden = true;
   document.body.appendChild(b);
   function openAnswers() {
     return Array.prototype.slice.call(article.querySelectorAll("details.answer[open]"));
   }
-  function refresh() { b.hidden = openAnswers().length === 0; }
+  function refresh() { b.disabled = openAnswers().length === 0; }
   b.addEventListener("click", function () {
     var open = openAnswers();
     if (!open.length) return;
