@@ -450,7 +450,7 @@ document$.subscribe(function () {
   });
 });
 
-// A small button in the bottom-right corner that closes every open answer on the page.
+// A small blue button at the bottom left of the text that closes every open answer on the page.
 // It is always there on exam pages, and greyed out while no answer is open.
 function addCollapseAll(article) {
   var old = document.querySelector(".qa-collapse-all");
@@ -484,6 +484,13 @@ function addCollapseAll(article) {
     }
     refresh();
   });
+  // sit near the left edge of the text column rather than in the far corner
+  function place() {
+    var left = article.getBoundingClientRect().left;
+    b.style.left = Math.max(16, Math.round(left)) + "px";
+  }
+  window.addEventListener("resize", place);
   article.addEventListener("toggle", refresh, true);
+  place();
   refresh();
 }
