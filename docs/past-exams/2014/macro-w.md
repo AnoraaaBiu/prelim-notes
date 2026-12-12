@@ -57,6 +57,16 @@ $$U_0 = \frac{\log\left[(A - g) K_0\right]}{\rho} + \frac{g}{\rho^2}.$$
 
 (You will use the identity $\int_0^{+\infty} t e^{-\rho t}\, dt = 1/\rho^2$.) Show that other things equal, a higher debt ratio decreases the consumer's welfare. Give the economic intuition behind this result.
 
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-w-cq1-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/macro-w-cq1-2.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 3](answers/macro-w-cq1-3.jpg){ loading=lazy }
+
 ## Part II: Several Short Questions
 
 ### 1. Open Source Software and Knowledge Capital
@@ -82,6 +92,16 @@ where $u$ is the proportion of time that people spend not working.
 - How might such a subsidy compare, in its effects, to a more traditional policy like a permanent investment tax credit?
 - Explain why the government's optimization problem becomes much harder if some people can pretend to be computer programmers even though their only real talent is in English Literature and they hate programming and in their free time they read Shakespeare instead of coding the latest update to Firefox.
 
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-w-cq2-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/macro-w-cq2-2.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 3](answers/macro-w-cq2-3.jpg){ loading=lazy }
+
 ### 2. Poverty, Stress and Impatience
 
 Recent work by Mullainathan and Shafir (2013) can be interpreted as claiming that psychological effects of poverty (perhaps interpretable as "stress") effectively cause poor people to become more impatient. This question asks you to think about some implications of that hypothesis using a buffer-stock model of saving.
@@ -94,6 +114,14 @@ Answer the following questions under the assumption that a target wealth ratio e
 - Suppose a "relaxed" person who is at the target level of wealth for a relaxed person suddenly gets hit by a negative shock to wealth (car crash; child's wedding; medical expenses) that push his wealth below $\hat{m}$. Will this person be expected subsequently to recover toward his orignal target wealth?
 - Suppose a "stressed" person who is at the target level of wealth for a stressed person suddenly gets hit by a positive shock (inheritance; lottery winnings) that push his wealth above $\hat{m}$. Will this person be expected to recover toward his orignal target wealth?
 - A recent study examined the consequences of giving poor people in a developing country a large lump sum of money. While they were better off for a while, eventually they subsided back into poverty indistinguishable from their initial circumstances. Is this what you would expect from the Mullainathan and Shafir (2013) model?
+
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-w-cq3-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/macro-w-cq3-2.jpg){ loading=lazy }
 
 ### 3. The Interest Elasticity of Saving in the Tractable Buffer Stock Model
 
@@ -132,3 +160,15 @@ Now modify the model by allowing technological change. The production function i
 **F.** Does the Solow model help us understand why some countries have higher income per capita than others? Discuss the model's strengths and weaknesses in this regard.
 
 **G.** Does the Solow model predict that income per capita in different countries will converge over time? If this happens under certain conditions, then state the conditions. How well does the empirical evidence on convergence fit the model? Explain.
+
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-w-cq4-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/macro-w-cq4-2.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 3](answers/macro-w-cq4-3.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 4](answers/macro-w-cq4-4.jpg){ loading=lazy }

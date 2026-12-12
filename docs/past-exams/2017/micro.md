@@ -102,6 +102,14 @@ Establish the following claims: for any bundle $x \in \mathbb{N}^\ell$ (of the d
 
 Show that $\mathcal{O} = \{(p^t, x^t)\}_{t=1}^{T}$ obeys GARP. (Note: be precise about which of the assumptions made in this question are actually used in your argument.)
 
+??? answer "Matt Zahn's answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/micro-cq1-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/micro-cq1-2.jpg){ loading=lazy }
+
 ### Question 2 (30 minutes)
 
 A firm uses capital and labor to produce its output. The output produced with $k$ units of capital and $\ell$ units of labor is $F(k, \ell)$. The firm operates in perfectly competitive markets, where the price of its output is 1 and the prices of capital and labor are $r > 0$ and $w > 0$ respectively. It chooses capital and labor to maximize profit, which is $F(k, \ell) - w\ell - rk$.
@@ -115,6 +123,18 @@ $$k^* = \frac{1}{16\, r \sqrt{wr}} \quad \text{and} \quad \ell^* = \frac{1}{16\,
 **(iii)** In both cases (i) and (ii), you should notice that the optimal choice of capital increases as $r$ falls. Relate this with general results on the behavior of factor demand.
 
 **(iv)** For the production function in case (i), the profit-maximizing choice of labor increases as $r$ falls, while in case (ii), a fall in $r$ could lead to a reduction in the use of labor. Relate these observations with properties of the production function.
+
+??? answer "Matt Zahn's answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/micro-cq2-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/micro-cq2-2.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 3](answers/micro-cq2-3.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 4](answers/micro-cq2-4.jpg){ loading=lazy }
 
 ## Section C
 
@@ -140,6 +160,30 @@ For the remaining parts, suppose that $v_A = 0$, players $B$ and $C$ each privat
 
 *(20 minutes for (f)–(g).)*
 
+??? answer "Matt Zahn's answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/micro-cq3-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/micro-cq3-2.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 3](answers/micro-cq3-3.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 4](answers/micro-cq3-4.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 5](answers/micro-cq3-5.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 6](answers/micro-cq3-6.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 7](answers/micro-cq3-7.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 8](answers/micro-cq3-8.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 9](answers/micro-cq3-9.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 10](answers/micro-cq3-10.jpg){ loading=lazy }
+
 ## Section D
 
 ### Question 1 (45 minutes)
@@ -150,6 +194,28 @@ The monopoly may offer separate policies contingent on whether or not the self-p
 
 In your answer make sure to formulate the insurer's problems before attempting to describe the insurance policies corresponding to the possible equilibria.
 
+??? answer "Matt Zahn's answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/micro-cq4-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/micro-cq4-2.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 3](answers/micro-cq4-3.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 4](answers/micro-cq4-4.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 5](answers/micro-cq4-5.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 6](answers/micro-cq4-6.jpg){ loading=lazy }
+
 ### Question 2 (15 minutes)
 
 State and prove the revelation principle for implementation in dominant strategies.
+
+??? answer "Matt Zahn's answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/micro-cq5-1.jpg){ loading=lazy }

@@ -99,6 +99,30 @@ $$\Pi = \varphi\sqrt{1 + \varphi^2/4} - (1/2)\varphi^2 \tag{17}$$
 
 Finally, use your conclusions from this analysis to discuss whether, in principle, an information friction of this kind might explain the degree of ‘excess smoothness' in aggregate consumption relative to the benchmark random walk model.
 
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-cq1-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/macro-cq1-2.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 3](answers/macro-cq1-3.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 4](answers/macro-cq1-4.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 5](answers/macro-cq1-5.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 6](answers/macro-cq1-6.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 7](answers/macro-cq1-7.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 8](answers/macro-cq1-8.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 9](answers/macro-cq1-9.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 10](answers/macro-cq1-10.jpg){ loading=lazy }
+
 ### References
 
 Muth, John F. (1960): "Optimal Properties of Exponentially Weighted Forecasts," *Journal of the American Statistical Association*, 55(290), 299–306.
@@ -118,6 +142,16 @@ Answer all of the questions below.
 - [2] What are the other conditions for the first welfare theorem?
 - [7] State the Friedman rule, derive it analytically, and explain the intuition.
 - [3] Why does Jerome Powell not follow the Friedman rule?
+
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-cq2-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/macro-cq2-2.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 3](answers/macro-cq2-3.jpg){ loading=lazy }
 
 ### II.2) [30] Efficiency Wages and Worker Monitoring
 
@@ -142,6 +176,20 @@ Although the technology is quite accurate for the majority of workers, it turns 
 **h)** [3] Assuming that any form of discrimination in hiring decisions or wages is illegal, how will equilibrium wages and the unemployment rate for the majority and for minority B compare?
 
 **i)** [2] Discuss which of the three situations might be the most desirable for the majority and for minority B workers.
+
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-cq3-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/macro-cq3-2.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 3](answers/macro-cq3-3.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 4](answers/macro-cq3-4.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 5](answers/macro-cq3-5.jpg){ loading=lazy }
 
 ## Part III
 
@@ -171,6 +219,12 @@ Take the budget constraints (2), (3) and (4) as given (do not attempt to prove t
 
 Which assumption of this model leads to "endogenous growth"? [A brief answer is expected, do not attempt to prove anything mathematically.]
 
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-cq4-1.jpg){ loading=lazy }
+
 ### Question 2
 
 Using the budget constraints show that consumption plus investment is equal to output,
@@ -179,11 +233,25 @@ $$C_t + K_{t+1} = Y_t,$$
 
 where $C_t = C_t^y + C_t^o$ is aggregate consumption. Compare this equation with the GDP identity in national accounting.
 
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-cq5-1.jpg){ loading=lazy }
+
 ### Question 3
 
 Derive the condition for the optimal intertemporal substitution of consumption when young and old, $C_t^y$ and $C_{t+1}^o$. Then show that the young's saving is equal to one half of their income net of tax
 
 $$K_{t+1} + B_{t+1} = \frac{(A - R)K_t - T_t}{2}.$$
+
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-cq6-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/macro-cq6-2.jpg){ loading=lazy }
 
 ### Question 4
 
@@ -197,6 +265,12 @@ $$G = \frac{A - R(1 + b)}{2 + b}.$$
 
 Give the economic intuition for why growth decreases with the ratio of government debt to capital, $b$.
 
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-cq7-1.jpg){ loading=lazy }
+
 ### Question 5
 
 Show that the dynamics of capital are related to the stock of government debt through the following equation,
@@ -205,10 +279,28 @@ $$K_{t+1} = \frac{A - R}{2}K_t - \frac{RB_t + B_{t+1}}{2}.$$
 
 Does a debt-financed fiscal stimulus increase output? [You will model a debt-financed fiscal stimulus in $t = 1$ as a decrease in $T_1$ financed by an equivalent increase in $B_2$. You will assume that whether the stimulus occurs or not, the debt-to-capital ratio stays constant from $t = 2$ onwards, i.e., $\forall t > 2$, $B_t/K_t = B_2/K_2$. You should pay attention to which variables are predetermined as part of the initial conditions in $t = 1$. You will characterize the impact of the fiscal stimulus on the output path $Y_1, Y_2, \ldots$]
 
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-cq8-1.jpg){ loading=lazy }
+
 ### Question 6
 
 What realistic changes in the assumptions of the model would it take to change your answer to the previous question? [This question is meant to evaluate your broader knowledge of the theoretical arguments for or against fiscal stimulus. You are encouraged to think about the features that make this model Keynesian or not. There is no need to write equations to answer this question.]
 
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-cq9-1.jpg){ loading=lazy }
+
 ### Question 7
 
 What is Ricardian equivalence in fiscal policy? Does this model exhibit Ricardian equivalence? What feature(s) of the model explain your answer?
+
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-cq10-1.jpg){ loading=lazy }

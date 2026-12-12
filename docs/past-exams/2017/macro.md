@@ -25,6 +25,16 @@ Answer each of the following questions in about 2 paragraphs each. Provide analy
 - State the functional form of the NKPC. Explain intuitively what every single coefficient and variable capture. State three of the main difficulties in empirically estimating the coefficients of the NKPC.
 - Write down the optimization problem of a firm that invests in a risky project using both its own net worth and funds borrowed at an exogenous interest rate. Discuss under what conditions the firm faces bankruptcy risk. Assume that the firm's lenders will receive a government bailout if the firm cannot repay the promised amount. Write down an analytic expression for the expected magnitude of the bailout.
 
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-cq1-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/macro-cq1-2.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 3](answers/macro-cq1-3.jpg){ loading=lazy }
+
 ### II.2) [35] Robotization and Factor Demand
 
 Consider a closed economy in which there is a representative agent with preferences $U = \sum \beta^t u(c_t)$ where $u(c_t) = \log c_t$.
@@ -47,6 +57,12 @@ This part explores the implications of standard models of sticky prices. Where p
 
 Write an expression for the standard Dixit-Stiglitz, love of varieties, utility function. Explain the natural economic interpretation of any parameters. Derive and/or explain an expression for the optimal relative consumption of any two goods in terms of their relative prices. Derive and/or explain the natural aggregate price index under these preferences.
 
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-cq2-1.jpg){ loading=lazy }
+
 ### Question 2
 
 Assume that prices are governed by the Calvo-style mechanism in which a proportion $\lambda$ of firms are allowed to change prices in any period. State conventional assumptions under which every firm that resets prices in any period chooses the same new price.
@@ -61,9 +77,21 @@ Suppose we start in period $t$ after any price adjustments. Show that there will
 
 What is happening to the relative consumption of the goods that have never changed price vs. those that have changed price a large number of times? Discuss the relative contribution to the level of utility of the goods that have never changed price versus those that have changed prices many times. What if any problems does this pose for the model and it's applicability to reality?
 
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-cq3-1.jpg){ loading=lazy }
+
 ### Question 5
 
 Now take the case of zero general price inflation, but suppose that some fixed share of firms have fully flexible prices, whereas the rest are subject to a common Calvo mechanism in which they are allowed to change price each period with probability $\lambda$. Make an argument that monetary policy should attempt to stabilize the price of the sticky price goods.
+
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-cq4-1.jpg){ loading=lazy }
 
 ### Question 6
 
@@ -73,19 +101,43 @@ Suppose that services prices are sticky, and change each period according to Cal
 
 Under the supposition that optimal central bank policy stabilizes the price of services, what will be the optimal rate of general price inflation? More particularly, will zero be the optimal rate of inflation? How will the characterization of the optimal rate of inflation depend on preference parameters and on the choice of price index? (Consider the ‘true' aggregate price index discussed above and a CPI-like index based on the price of a fixed consumption basket.)
 
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-cq5-1.jpg){ loading=lazy }
+
 ### Question 7
 
 An alternative formulation of sticky prices is based on menu costs. In the menu cost model, a firm pays a fixed real cost each time it changes prices. In this model, we generally assume that, in addition to any other shocks, each firm faces a persistent, idiosyncratic productivity shock.
 
 Explain why, under positive general price inflation, we should expect less skewness in prices under menu costs than under Calvo pricing. In particular, it is less likely that we see prices far below their flexible-price value.
 
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-cq6-1.jpg){ loading=lazy }
+
 ### Question 8
 
 Take the menu cost model with no secular changes in flexible-price relative prices. Make an argument that the optimal level of general price inflation is zero.
 
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-cq7-1.jpg){ loading=lazy }
+
 ### Question 9
 
 Return to the realistic case of secular change in the rate of inflation of goods versus services. Suppose that the menu cost is the same for both goods and services. Discuss the optimal inflation rate in this model.
+
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-cq8-1.jpg){ loading=lazy }
 
 ## Part III: The Intertemporal Elasticity of Substitution, the PIH, and Micro Data
 
@@ -110,6 +162,14 @@ $$\text{þ}_{\mathsf{r}} \equiv \rho^{-1}(\mathsf{r} - \vartheta) - \mathsf{r}.$
 
 **b)** Structural microeconomic models generally fit the data best with $\rho$ values around 2. For convenience calibrate $\rho = 2$ and $\gamma = 0$. Discuss why, for quantitatively plausible calibrations of $\mathsf{r}$ and $\vartheta$, this model implies that the effects of interest rates on consumption should be very large.
 
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-cq9-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/macro-cq9-2.jpg){ loading=lazy }
+
 ### Question 2
 
 The model's implication that consumption should respond very strongly (and immediately) to changes in interest rates is a chief failing of the RA model.[^2] For this reason and many others, a recent literature has explored heterogeneous agent (HA) models in which consumers face uncertainty and are impatient. For consumers who are impatient enough that they do not hold much wealth, such models imply a drastically smaller response of consumption to changes in interest rates.
@@ -123,6 +183,12 @@ The model's implication that consumption should respond very strongly (and immed
 
 Suppose that you find that, in your empirical data, on average for such persons, when interest rates change, their spending changes by about the same amount as their interest income. Explain why this implies that the assumption that everyone has a value of $\rho = 2$ is rejected, and why a potential solution to this problem is to assume that, for these people (‘the nonworking rich'), the value of $\rho$ is very large.
 
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-cq10-1.jpg){ loading=lazy }
+
 ### Question 3
 
 Motivated by the discussion above, you decide that the next step is to test whether the perfect foresight model with small $\rho^{-1}$ is really a good model for ‘the rich'. Your idea is to compare ‘rich' people with predictably different future paths of noncapital income and see if their spending paths are related their income paths (violating Fisherian separation).
@@ -131,6 +197,12 @@ Motivated by the discussion above, you decide that the next step is to test whet
 
 **b)** The assumption that $\rho^{-1}$ is small of course corresponds to an assumption that $\rho$ is large. Suppose you were willing to abandon the assumption that ‘the rich' have perfect foresight, and want to assume instead that they experience substantial uncertainty, both about their remaining labor income before retirement, and about the size of their post-retirement income. If you could measure the degree of uncertainty that different ‘rich' consumers face, how might you go about testing whether the assumption that $\rho$ is very large for such consumers is correct?
 
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-cq11-1.jpg){ loading=lazy }
+
 ### Question 4
 
 Suppose that you concluded from the last exercises that the model where ‘the rich' have high $\rho$ but face little (labor income) uncertainty, even during their working years, is an adequate explanation for their small responsiveness to interest rates. In about a paragraph, describe the full story of how it is that such a HA model could produce a low overall $\mathsf{r}$ sensitivity of aggregate $C$ by explaining low sensitivity for different kinds of consumers differently.
@@ -138,6 +210,12 @@ Suppose that you concluded from the last exercises that the model where ‘the r
 ### Question 5
 
 The only kind of uncertainty contemplated in the prior discussion was about labor income. Of course, there is also uncertainty about the rates of return on risky assets. What would the model described above imply about the proportion of their wealth portfolios that different kinds of agents in the model would exhibit? Make a guess whether that implication of the model would be borne out in empirical evidence.
+
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-cq12-1.jpg){ loading=lazy }
 
 ### References
 

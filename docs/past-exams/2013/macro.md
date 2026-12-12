@@ -64,6 +64,20 @@ Provide a mathematical derivation of this result as well as the underlying econo
 
 **8.** (Bonus question) The Friedman rule for monetary policy (proposed by economist Milton Friedman) is that the inflation rate should be equal to minus the real interest rate, $\pi = -\rho$. Is the Friedman rule welfare-maximizing in this model? [To answer this question you may assume that there is a satiation level of money, $m^*$, such that $v'(m^*) = 0$.] Is the Friedman rule a reason to maintain a low level of government debt?
 
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-cq1-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/macro-cq1-2.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 3](answers/macro-cq1-3.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 4](answers/macro-cq1-4.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 5](answers/macro-cq1-5.jpg){ loading=lazy }
+
 ## Part II
 
 ### Short Discussion Question
@@ -82,6 +96,16 @@ when preferences satisfy the "balanced growth" condition in a perfect foresight 
 - **b)** They are driven mostly by optimizing responses to interest rate shocks
 
 **3.** Use the logic of the first order condition to discuss whether you would expect the addition of uncertainty about future consumption to change the implications of the frictionless model about the relationship between movements in consumption and equilibrium labor supply.
+
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-cq2-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/macro-cq2-2.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 3](answers/macro-cq2-3.jpg){ loading=lazy }
 
 ### Long Discussion Question
 
@@ -147,6 +171,22 @@ can be interpreted as the results of an increase in perceived uncertainty. Discu
 
 **8.** Now produce a balanced assessment of the extent to which the important facts of the Great Recession can or cannot be explained using the models metioned above as resulting from an increase in either (a) labor income uncertainty or (b) financial uncertainty or (c) both. If there are places where the models described above perform poorly, please highlight them and speculate about the kinds of models that might perform better.
 
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-cq3-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/macro-cq3-2.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 3](answers/macro-cq3-3.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 4](answers/macro-cq3-4.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 5](answers/macro-cq3-5.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 6](answers/macro-cq3-6.jpg){ loading=lazy }
+
 ### References
 
 - Merton, Robert C. (1969): "Lifetime Portfolio Selection under Uncertainty: The Continuous Time Case," *Review of Economics and Statistics*, 50, 247–257.
@@ -169,6 +209,16 @@ Throughout this question, consider two specific utility functions:
 
 **D.** Briefly discuss the relevance of your results to the debate over Ricardian Equivalence.
 
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-cq4-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/macro-cq4-2.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 3](answers/macro-cq4-3.jpg){ loading=lazy }
+
 ## Part IV
 
 Consider each of the following changes in an economy. In each case, assume the change is permanent. Say how the following macroeconomic variables are affected: the level and growth rate of output, nominal and real interest rates, the real wage, and inflation. Describe what happens to these variables in the short run and in the long run. Base your answers on standard macroeconomic models and say what models you are using. (You do not need to prove your answers; you can just say that a certain model implies certain effects.)
@@ -180,6 +230,14 @@ Consider each of the following changes in an economy. In each case, assume the c
 **C.** An increase in the growth rate of total factor productivity.
 
 **D.** An increase in the retirement age for workers.
+
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-cq5-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/macro-cq5-2.jpg){ loading=lazy }
 
 [^1]: Note that the subscriptless version of the $\dot{\mathbf{r}}$, is *not* equal to the mean: $\mathbb{E}_t[\dot{\mathbf{r}}_{t+1}] = \dot{\mathbf{r}} - \sigma^2_{\dot{\mathbf{r}}}/2$.
 [^2]: The bold font is used for the risky return and the narrow font for the safe return.

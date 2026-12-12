@@ -53,6 +53,22 @@ Calculate the level of the infrastructure capital stock $n_0$ that a government 
     - ii. We now know, in 2016, that large budget deficits have not led to much (if any) increase in inflation (despite some forecasts in 2009 and 2010 that this would happen)
     - iii. The unemployment rate in the U.S. is now about 5 percent, while it was about 11 percent at the end of 2009.
 
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-cq1-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/macro-cq1-2.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 3](answers/macro-cq1-3.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 4](answers/macro-cq1-4.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 5](answers/macro-cq1-5.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 6](answers/macro-cq1-6.jpg){ loading=lazy }
+
 ## Part II
 
 Answer all of the questions below.
@@ -75,6 +91,20 @@ Answer the following questions in about two paragraphs each:
 
 **g)** [4] Now let us discuss the microfoundations of the credit spread $\rho$. Contrary to our assumptions in point e), assume that both lenders and borrowers agree that the credit spread captures increased risk of default which results from a mean-preserving increase in volatility of the future income of borrowers. If they are both risk-neutral and if there are no bankruptcy costs, will the increase in the credit spread affect economic activity? Explain why/why not. How would you capture this argument in one of the diagrams that you drew in part f)?
 
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-cq2-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/macro-cq2-2.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 3](answers/macro-cq2-3.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 4](answers/macro-cq2-4.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 5](answers/macro-cq2-5.jpg){ loading=lazy }
+
 ### II.2) [15] Technological Progress
 
 These days, many people are concerned that technological progress will make more and more workers redundant and lead to massive unemployment.
@@ -84,6 +114,14 @@ These days, many people are concerned that technological progress will make more
 **b)** [1] Explain in two or three sentences why many non-economists do not understand this mechanism.
 
 **c)** [9] State and describe three factors that this basic neo-classical model is missing and that may explain why technological progress may lead to unemployment in the real world. For each factor, explain whether the resulting unemployment would be short-term or long-term.
+
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-cq3-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/macro-cq3-2.jpg){ loading=lazy }
 
 ## Part III
 
@@ -109,11 +147,25 @@ that is, the government finances the repayment of its debt, $(1 + i_{t-1}) B_{t-
 
 What is the economic justification/interpretation for putting real money holdings into the consumer's utility function? Why does utility depend on *real* rather than *nominal* money holdings?
 
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-cq4-1.jpg){ loading=lazy }
+
 ### Question 2
 
 Show that the first-order conditions for the consumer's problem can be written as,
 
 $$\begin{aligned} u'(C_t) &= \beta(1 + i_t)\frac{P_t}{P_{t+1}} u'(C_{t+1}), \\ v'\left(\frac{M_t}{P_t}\right) &= u'(C_t)\left(1 - \frac{1}{1 + i_t}\right). \end{aligned}$$
+
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-cq5-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/macro-cq5-2.jpg){ loading=lazy }
 
 ### Question 3
 
@@ -129,6 +181,14 @@ where $L(\cdot, \cdot)$ is a function of $Y$ and $i$ that is implicitly defined 
 
 The following questions focus on the impact of a change in period-1 money supply, $M_1$, on the price level in the same period, $P_1$, under different assumptions about future money supply. You will then be asked to interpret recent experience with US monetary policy in light of the model.
 
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-cq6-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/macro-cq6-2.jpg){ loading=lazy }
+
 ### Question 4
 
 Assume (just for this question) that the growth rates in money supply and in prices are constant and equal, and that the endowment is constant
@@ -141,6 +201,14 @@ $$\frac{dP_1}{P_1} = \frac{dM_1}{M_1}.$$
 
 Do you think that this version of the model is consistent with, or contradicts, the "quantity theory of money"?
 
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-cq7-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/macro-cq7-2.jpg){ loading=lazy }
+
 ### Question 5
 
 The zero-lower-bound (ZLB) constraint stipulates that the nominal interest rate cannot be negative,
@@ -148,6 +216,12 @@ The zero-lower-bound (ZLB) constraint stipulates that the nominal interest rate 
 $$i_t \ge 0.$$
 
 Does this constraint hold in the present model? (Give a mathematical answer and an economic intuition.)
+
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-cq8-1.jpg){ loading=lazy }
 
 ### Question 6
 
@@ -161,6 +235,12 @@ Then show that in equilibrium real money holdings are indeterminate and can take
 
 *Figure 1: Utility of real money holdings*
 
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-cq9-1.jpg){ loading=lazy }
+
 ### Question 7
 
 Assume (just for this question) that money supply from period 2 onwards is given and independent of money supply in period 1, that is, changing $M_1$ has no impact on $M_t$ for $t \ge 2$ (note the difference with the assumption made in question 4). This implies that when $M_1$ changes $P_2$ remains constant (take this claim as given, there is no need to prove it).
@@ -171,6 +251,14 @@ $$\frac{dP_1}{dM_1} = 0.$$
 
 Give an economic intuition for this result.
 
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-cq10-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/macro-cq10-2.jpg){ loading=lazy }
+
 ### Question 8
 
 Figure 2 shows the monetary base, the interest rate and the price level in the US since 2000. Based on your answers to the previous questions, explain why some economists thought that US monetary policy would lead to high inflation, and why they were wrong. Discuss the assumptions that must be made about expected future money supply for the model to explain the data.
@@ -178,3 +266,11 @@ Figure 2 shows the monetary base, the interest rate and the price level in the U
 ![Figure 2: Fed funds rate, monetary base and consumer price index in the US, 2000 to 2016](macro-fig-2.png)
 
 *Figure 2: Monetary Base, Federal Funds Rate and Consumer Price Index in the US (2000:01–2016:06). Source: FRED Database*
+
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-cq11-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/macro-cq11-2.jpg){ loading=lazy }

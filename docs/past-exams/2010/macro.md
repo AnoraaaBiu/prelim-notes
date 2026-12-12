@@ -53,6 +53,28 @@ Finally, the government is assumed to follow a balanced budget policy so that th
 
 **5.** Finally, undertake an analysis of the impact of each type of the government spending increase on steady state welfare. Will steady state welfare rise or fall with each type of government expenditure increase? Make whatever calculations are needed, and explain carefully the effects in economic terms.
 
+??? answer "Jeongwon (John) Son's answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-cq1-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/macro-cq1-2.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 3](answers/macro-cq1-3.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 4](answers/macro-cq1-4.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 5](answers/macro-cq1-5.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 6](answers/macro-cq1-6.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 7](answers/macro-cq1-7.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 8](answers/macro-cq1-8.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 9](answers/macro-cq1-9.jpg){ loading=lazy }
+
 ## Part II
 
 The following question explores a one-period, general equilibrium problem intended to shed light on the financial crisis. In particular, this model is designed to explain the fact that we observed low employment and high risk premia on risky assets during the crisis.
@@ -179,6 +201,26 @@ Thus, this model might be used to explain why low wealth of Wall Street could be
 
 Note: this problem is derived from Beaudry and Lahiri, 'Risk Allocation, Debt Fueled Expansion and Financial Crisis,' 2009.
 
+??? answer "Jeongwon (John) Son's answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-cq2-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/macro-cq2-2.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 3](answers/macro-cq2-3.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 4](answers/macro-cq2-4.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 5](answers/macro-cq2-5.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 6](answers/macro-cq2-6.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 7](answers/macro-cq2-7.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 8](answers/macro-cq2-8.jpg){ loading=lazy }
+
 ## Part III
 
 Consider the textbook ISLM model for a closed economy:
@@ -234,3 +276,23 @@ Otherwise the model is the same as usual. Assume that the central bank holds $M$
 - **(a)** Is this money demand function more or less realistic than the standard one? Explain.
 - **(b)** In this version of the model, suppose that $G$ rises. Is the effect on $Y$ positive, negative, or ambiguous? <u>Either</u> prove your answer mathematically <u>or</u> explain by showing how the IS and/or LM curves shift (you do not need to do both).
 - **(c)** In this version of the model, suppose that $T$ rises. Is the effect on $Y$ positive, negative, or ambiguous? <u>Either</u> prove your answer mathematically or explain by showing how the IS and/or LM curves shift.
+
+??? answer "Jeongwon (John) Son's answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-cq3-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/macro-cq3-2.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 3](answers/macro-cq3-3.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 4](answers/macro-cq3-4.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 5](answers/macro-cq3-5.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 6](answers/macro-cq3-6.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 7](answers/macro-cq3-7.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 8](answers/macro-cq3-8.jpg){ loading=lazy }

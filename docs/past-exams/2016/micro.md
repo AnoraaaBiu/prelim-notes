@@ -75,6 +75,14 @@ An incumbent faces the possibility of entry by a challenger. First the challenge
 
 **(e)** Consider a variant of the game in which the challenger is financially constrained so that it can survive at most $T - 2$ fights. Specifically, the variant differs from the original game in the following aspect: the histories in which (i) at the start of the game the challenger enters and (ii) the incumbent fights in $T - 1$ periods are terminal histories (the challenger has to exit). For the terminal history in which the incumbent fights in the first $T - 1$ periods, the incumbent's payoff is $M - (T - 2)F$ and the challenger's payoff is $-f - (T - 2)F$. For the terminal history in which the incumbent accommodates in one of the first $T - 1$ periods and fights in the remainder of these periods and in the last period, the incumbent's payoff is $C - (T - 2)F$ and the challenger's payoff is $-f + C - (T - 2)F$. Find a pure strategy SPE of this game.
 
+??? answer "Huan Zeng's answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/micro-cq1-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/micro-cq1-2.jpg){ loading=lazy }
+
 ### Question 4 (40 minutes)
 
 A seller and a buyer can engage in trade for two periods. The seller is either a good type or an opportunistic type and this is his private information. The common prior on the seller's type is that he is good with probability $1/2$.
@@ -91,6 +99,16 @@ For the remaining questions, consider the game with two periods.
 
 **(c)** Find the pure strategy Perfect Bayesian Equilibrium (Equilibria) of the two-period game. Are there differences in the effort levels chosen by the opportunistic seller in each period? Explain why.
 
+??? answer "Huan Zeng's answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/micro-cq2-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/micro-cq2-2.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 3](answers/micro-cq2-3.jpg){ loading=lazy }
+
 ## Part C
 
 ### Question 5 (20 minutes)
@@ -103,9 +121,23 @@ Consider a preference relation $\succsim_2$ on the set $\mathcal{D}$ of the cumu
 
 **(c)** Does it display risk aversion?
 
+??? answer "Huan Zeng's answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/micro-cq3-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/micro-cq3-2.jpg){ loading=lazy }
+
 ### Question 6 (20 minutes)
 
 Let $\mathcal{B}$ be a set of subsets of $\mathbb{R}^n$ that includes all subsets of $\mathbb{R}^n$ of up to three elements, and let $c : \mathcal{B} \to \mathcal{B}$ be a *choice function*. Suppose that the choice structure $(\mathcal{B}, c)$ satisfies the weak axiom of revealed preference. Let $\succsim^*$ be a binary relation on $\mathbb{R}^n$ defined by $x \succsim^* y$ if and only if there is $B \in \mathcal{B}$ such that $x, y \in B$ and $x \in c(B)$. Show that $\succsim^*$ is complete and transitive.
+
+??? answer "Huan Zeng's answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/micro-cq4-1.jpg){ loading=lazy }
 
 ### Question 7 (40 minutes)
 
@@ -116,3 +148,13 @@ The utility of business travelers is $U(p, t; \theta_B) = v - \theta_B p - t$ an
 **(a)** Assuming that the monopoly is profit maximizing and that it sells tickets to both types of travelers, describe the optimal price discrimination scheme.
 
 **(b)** How does the optimal price discrimination scheme depend on the underlying parameters $\lambda$, $\theta_B$, $\theta_T$ and $c$?
+
+??? answer "Huan Zeng's answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/micro-cq5-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/micro-cq5-2.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 3](answers/micro-cq5-3.jpg){ loading=lazy }

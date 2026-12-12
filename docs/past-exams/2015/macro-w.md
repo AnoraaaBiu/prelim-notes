@@ -24,6 +24,16 @@ Question I involves 2 problems, each of which have some choice on which parts to
 
 **(e)** Discuss the merits of the representative agent model for explaining aggregate consumption.
 
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-w-cq1-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/macro-w-cq1-2.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 3](answers/macro-w-cq1-3.jpg){ loading=lazy }
+
 ### Problem 2 (do all parts except where otherwise specified)
 
 **(a)** [In] the standard approach to intertemporal optimization, consumers use borrowing and saving to smooth consumption in response to ups and downs in income. This phenomenon is reflected in the permanent income hypothesis (PIH) and under certain assumptions implies that consumption should approximately follow a random walk.
@@ -72,6 +82,22 @@ $$E_t \tau_{t+1} = \tau_t$$
 
     **Problem:** Explain how suprise inflation works as a tax in this model and discuss the merits of substituting variable inflation for tax variability in light of the smoothing results above. (To keep from getting too far into monetary economics, you may simply suppose that the government can set the price level at the beginning of any period.)
 
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-w-cq2-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/macro-w-cq2-2.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 3](answers/macro-w-cq2-3.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 4](answers/macro-w-cq2-4.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 5](answers/macro-w-cq2-5.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 6](answers/macro-w-cq2-6.jpg){ loading=lazy }
+
 ## Question II
 
 ### II.1) [25] Short Questions
@@ -87,6 +113,18 @@ Answer the following questions in a few paragraphs each including some algebra:
 **d)** [5] Describe the no-shirking condition in the Shapiro-Stiglitz efficiency wage model and explain the comparative statics it gives rise to.
 
 **e)** [5] Taking a step back, what are efficiency wage models good for, and what other efficiency wage models are there? What are matching models of the labor market good for?
+
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-w-cq3-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/macro-w-cq3-2.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 3](answers/macro-w-cq3-3.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 4](answers/macro-w-cq3-4.jpg){ loading=lazy }
 
 ### II.2) [50] Financial Constraints and Externalities
 
@@ -120,6 +158,28 @@ The period 1 value function of an individual entrepreneur is given by $V^e(n^e, 
 
 **i)** Now compare the period 0 optimization problem of private agents with the problem of a constrained social planner who chooses the period 0 allocations in the economy and takes the continuation utility $V^i(\cdot)$ of both sets of agents as given. Note that the constrained planner internalizes that individual variables and sector-wide variables are identical in equilibrium, i.e. $n^e = N^e$.
 
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-w-cq4-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/macro-w-cq4-2.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 3](answers/macro-w-cq4-3.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 4](answers/macro-w-cq4-4.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 5](answers/macro-w-cq4-5.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 6](answers/macro-w-cq4-6.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 7](answers/macro-w-cq4-7.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 8](answers/macro-w-cq4-8.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 9](answers/macro-w-cq4-9.jpg){ loading=lazy }
+
 ## Question III
 
 Consider the textbook Solow growth model. Let $s$ be the saving rate, $n$ the population growth rate, and $d$ the depreciation rate. Assume the aggregate production function is $Y = F(K, EL)$, where the $E$ is the efficiency of labor, which has a growth rate of $g$. Unless otherwise noted, the production function exhibits constant returns to scale, and capital and labor are paid their marginal products.
@@ -138,6 +198,26 @@ Consider the textbook Solow growth model. Let $s$ be the saving rate, $n$ the po
 - (ii) Derive the steady state level of the net wage after the new policy is introduced. What value of $\tau$ maximizes the steady state net wage (assuming $\tau$ must lie between zero and one)? Derive the answer mathematically and provide economic intuition.
 
 **F.** Now assume the aggregate production function is $Y = K^{\alpha}(EL)^{\beta}$, where $0 < \alpha + \beta < 1$. Otherwise, make the usual assumptions in the Solow model. Discuss how the process of economic growth in this case differs from the standard Solow results. Will per capita income rise, fall, or stay constant over time? Are different answers possible depending on parameter values? Try to give precise answers, and provide economic intuition (formal derivations not required).
+
+??? answer "Anonymous answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/macro-w-cq5-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/macro-w-cq5-2.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 3](answers/macro-w-cq5-3.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 4](answers/macro-w-cq5-4.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 5](answers/macro-w-cq5-5.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 6](answers/macro-w-cq5-6.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 7](answers/macro-w-cq5-7.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 8](answers/macro-w-cq5-8.jpg){ loading=lazy }
 
 [^1]: Note: we could derive this loss function starting from the consumers problem.
 [^2]: Assuming, for example, that the tax is an income tax and that consumer income is exogenous and constant, we can interchangeably talk about tax revenue and the marginal tax rate.
