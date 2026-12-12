@@ -80,6 +80,12 @@ $$p_3 x_3 + p_4 x_4 + Q(p_1, p_2)\, z \le w.$$
 
 Comment on the significance of $Q$.
 
+??? answer "Qingyang Han's answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/micro-bq1-1.jpg){ loading=lazy }
+
 ### Question 4 (40 minutes)
 
 **(a)** Let $\{F(\cdot, t)\}_{t \in T}$ be a family of distribution functions parameterized by $t \in T$, where $T$ is an interval of $\mathbb{R}$. This family is said to be ranked by first order (second order) stochastic dominance if $F(\cdot, t'')$ first order (second order) stochastically dominates $F(\cdot, t')$ whenever $t'' > t'$.
@@ -109,6 +115,14 @@ $$V(x, t) = \int_S \big[h(w - x) + g(rx + s)\big]\, dF(s, t),$$
 where $h$ and $g$ are increasing functions. Suppose that $g$ is infinitely differentiable and concave (so $g''(z) \le 0$ for all $z > 0$) and that $\{F(\cdot, t)\}_{t \in T}$ is ordered by first order stochastic dominance. Explain why this is sufficient to guarantee that the agent saves less as $t$ increases.
 
 In the case where $\{F(\cdot, t)\}_{t \in T}$ is ordered by second order stochastic dominance, find a condition on $g$ (in addition to its concavity) which guarantees that the agent saves less with higher $t$.
+
+??? answer "Qingyang Han's answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/micro-bq2-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/micro-bq2-2.jpg){ loading=lazy }
 
 ## Part C
 
@@ -142,6 +156,18 @@ For example, if player 1 plays T, then 2 observes $t$ with probability $1 - \var
 
 **(g)** Find the subgame perfect equilibria in mixed strategies in this game. What are the limits of these mixed equilibria as $\varepsilon$ approaches zero?
 
+??? answer "Qingyang Han's answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/micro-bq3-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/micro-bq3-2.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 3](answers/micro-bq3-3.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 4](answers/micro-bq3-4.jpg){ loading=lazy }
+
 ### Question 6 (20 minutes)
 
 Each of two players receives a ticket on which there is a number in $\{0, \frac{1}{N}, \ldots, \frac{N}{N}\}$ with some given finite $N$. The number on a player's ticket is the value of a prize that he will receive. The two prizes are identically and independently distributed with distribution function $F$. Each player is asked independently and simultaneously whether she wants to exchange her ticket for the other player's ticket without knowing the number on the other player's ticket. If both players agree to exchange, then the tickets are exchanged; otherwise each player receives her own prize. Each player's objective is to maximize the expected value of the prize that she ultimately receives.
@@ -150,6 +176,12 @@ Each of two players receives a ticket on which there is a number in $\{0, \frac{
 
 **(b)** Characterize all the Bayesian-Nash equilibria (in both pure strategies and mixed strategies) of this game. What properties do all equilibrium outcomes share across the equilibria?
 
+??? answer "Qingyang Han's answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/micro-bq4-1.jpg){ loading=lazy }
+
 ## Part D
 
 ### Question 7 (30 minutes)
@@ -157,6 +189,14 @@ Each of two players receives a ticket on which there is a number in $\{0, \frac{
 Consider a labor market in which two profit maximizing firms bid for the workers' services. Each worker's type, depicting the worker's productivity, is a draw from some continuous distribution on $[\underline{\theta}, \bar{\theta}]$, and is the worker's private information. Suppose that, once the worker observes his type, he can choose to submit to a costless test that reveals his type perfectly. Before bidding for workers the two firms observe whether the worker has taken the test and the test result, if he has.
 
 Show that in any subgame perfect Nash equilibrium of this model all worker types submit to the test and that the firm offers a wage no greater than $\underline{\theta}$ to any worker not doing so.
+
+??? answer "Qingyang Han's answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/micro-bq5-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/micro-bq5-2.jpg){ loading=lazy }
 
 ### Question 8 (30 minutes)
 
@@ -169,3 +209,11 @@ Suppose that the price of the item being auctioned increases continuously and is
 **(b)** State the Gibbard-Satterthwaite theorem.
 
 **(c)** The instructions in this mechanism reveal truthfully the values of the bidders. How is this possible in view of the Gibbard-Satterthwaite theorem?
+
+??? answer "Qingyang Han's answer"
+
+    Handwritten solution, scanned.
+
+    ![Handwritten answer, page 1](answers/micro-bq6-1.jpg){ loading=lazy }
+
+    ![Handwritten answer, page 2](answers/micro-bq6-2.jpg){ loading=lazy }
