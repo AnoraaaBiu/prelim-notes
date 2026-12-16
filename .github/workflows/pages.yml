@@ -25,6 +25,7 @@ jobs:
           python-version: "3.12"
       - run: pip install -r requirements.txt
       - run: mkdocs build --strict
+      - run: rm -f site/sitemap.xml site/sitemap.xml.gz
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
