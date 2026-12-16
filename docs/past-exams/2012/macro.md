@@ -38,7 +38,7 @@ where $Y_t$ is output, $K_t$ is physical capital, $H_t$ is human capital, $\mu$ 
 
 **7.** Next, consider the case where there are constant returns to scale so that $\alpha+\beta=1$. Compare the results for the case of constant returns to scale with those for the case of increasing returns to scale. Specifically: (a) Compare the steady state values of $g^*$ and $z^*$. (b) Compare the phase diagrams that describe the nature of the dynamics for the growth rate of physical capital. (c) Compare the effects on the economy of an increase in $\mu$ on the growth rate of physical capital. (d) Compare the effects on the steady state value of the growth rate of output. Most importantly, provide an economic explanation of any differences in results that may occur.
 
-??? answer "Huan Dong's answer"
+??? answer "Anonymous answer"
 
     Handwritten solution, scanned.
 
@@ -91,7 +91,7 @@ b) The collapse in the prices of risky assets was a 'self-fulfilling prophecy': 
 
 c) Neither job insecurity nor self-fulfilling prophecies were involved; instead, households' perceptions of the underlying "true" degree of risk associated with different asset classes changed. Specifically, investments in housing, which had previously been viewed as safe, now became viewed as risky.
 
-??? answer "Huan Dong's answer"
+??? answer "Anonymous answer"
 
     Handwritten solution, scanned.
 
@@ -119,7 +119,7 @@ Consider the textbook Solow growth model. Let $s$ be the saving rate, $n$ the po
 
 **(c)** In a paragraph or two, discuss the following statement: "The Solow model implies that higher saving rates raise per capita income. In the real world, countries with low saving rates tend to have lower incomes per capita than countries with high saving rates. Thus the textbook Solow model explains a large part of the differences in living standards across countries."
 
-??? answer "Huan Dong's answer"
+??? answer "Anonymous answer"
 
     Handwritten solution, scanned.
 
@@ -159,7 +159,7 @@ For each case, assume that, when they make their decisions in period 1, agents k
 
 **(d)** "Money is neutral if prices are flexible. The more rigid are prices, the greater the real effects of money." Discuss this statement in a paragraph or two. Incorporate basic macroeconomic principles and the lessons of this problem.
 
-??? answer "Huan Dong's answer"
+??? answer "Anonymous answer"
 
     Handwritten solution, scanned.
 

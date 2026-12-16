@@ -27,7 +27,7 @@ Each of the following statements is true or false. If true, provide a proof; and
 
 **(e)** Every core allocation of a finite exchange economy can be sustained as a competitive equilibrium.
 
-??? answer "Qingyang Han's answer"
+??? answer "Anonymous answer"
 
     Handwritten solution, scanned.
 
@@ -44,7 +44,7 @@ Each of the following statements is true or false. If true, provide a proof; and
 
 **(b)** In *The Theory of Value*, Debreu presents a set of conditions under which a preference relation can be represented by a utility function. Explain what such a result means. In particular, can *incomplete* and *non-transitive* preference relations be *represented* by a utility function? In giving reasons for your answer, include precise definitions of the italicized terms. Draw the relevance, briefly and sharply, of Debreu's result to basic results in the theory of general economic equilibrium.
 
-??? answer "Qingyang Han's answer"
+??? answer "Anonymous answer"
 
     Handwritten solution, scanned.
 
@@ -80,7 +80,7 @@ $$p_3 x_3 + p_4 x_4 + Q(p_1, p_2)\, z \le w.$$
 
 Comment on the significance of $Q$.
 
-??? answer "Qingyang Han's answer"
+??? answer "Anonymous answer"
 
     Handwritten solution, scanned.
 
@@ -116,7 +116,7 @@ where $h$ and $g$ are increasing functions. Suppose that $g$ is infinitely diffe
 
 In the case where $\{F(\cdot, t)\}_{t \in T}$ is ordered by second order stochastic dominance, find a condition on $g$ (in addition to its concavity) which guarantees that the agent saves less with higher $t$.
 
-??? answer "Qingyang Han's answer"
+??? answer "Anonymous answer"
 
     Handwritten solution, scanned.
 
@@ -156,7 +156,7 @@ For example, if player 1 plays T, then 2 observes $t$ with probability $1 - \var
 
 **(g)** Find the subgame perfect equilibria in mixed strategies in this game. What are the limits of these mixed equilibria as $\varepsilon$ approaches zero?
 
-??? answer "Qingyang Han's answer"
+??? answer "Anonymous answer"
 
     Handwritten solution, scanned.
 
@@ -176,7 +176,7 @@ Each of two players receives a ticket on which there is a number in $\{0, \frac{
 
 **(b)** Characterize all the Bayesian-Nash equilibria (in both pure strategies and mixed strategies) of this game. What properties do all equilibrium outcomes share across the equilibria?
 
-??? answer "Qingyang Han's answer"
+??? answer "Anonymous answer"
 
     Handwritten solution, scanned.
 
@@ -190,7 +190,7 @@ Consider a labor market in which two profit maximizing firms bid for the workers
 
 Show that in any subgame perfect Nash equilibrium of this model all worker types submit to the test and that the firm offers a wage no greater than $\underline{\theta}$ to any worker not doing so.
 
-??? answer "Qingyang Han's answer"
+??? answer "Anonymous answer"
 
     Handwritten solution, scanned.
 
@@ -210,7 +210,7 @@ Suppose that the price of the item being auctioned increases continuously and is
 
 **(c)** The instructions in this mechanism reveal truthfully the values of the bidders. How is this possible in view of the Gibbard-Satterthwaite theorem?
 
-??? answer "Qingyang Han's answer"
+??? answer "Anonymous answer"
 
     Handwritten solution, scanned.
 

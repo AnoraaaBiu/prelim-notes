@@ -28,7 +28,7 @@ This question is in two parts: the first concerns some basic results in microeco
 3. The convexity of the constraint set, the Slater's form of the constraint qualification and the concavity of the functions specifying the constraint; all of these in the context of the theory of finite-dimensional constrained optimization.
 4. Pontryagin's maximum principle and the Euler-Lagrange conditions in the calculus of variations.
 
-??? answer "Mateo's answer"
+??? answer "Anonymous answer"
 
     Handwritten solution, scanned.
 
@@ -58,7 +58,7 @@ Consider a two-person, two-commodity economy in which the first person likes the
 6. Is this economy an example, or a counter-example, to the claim that every core allocation can be sustained as a competitive equilibrium? Justify your answer.
 7. Consider an alternative distribution of property rights in which each person owns a unit amount of the one commodity that he or she prefers to the other. Show the changes that are effected in the set of (a) Pareto optimal and (b) core allocations. Specify whether the set of competitive equilibria in this economy can be ranked on the basis of the amount of trade that is effected.
 
-??? answer "Mateo's answer"
+??? answer "Anonymous answer"
 
     Handwritten solution, scanned.
 
@@ -80,7 +80,7 @@ $$\max_{y \in A_2} \min_{x \in A_1} u_2(x, y) = -\min_{y \in A_2} \max_{x \in A_
 
 Furthermore, $y \in A_2$ solves the problem $\max_{y \in A_2} \min_{x \in A_1} u_2(x, y)$ if and only if it solves the problem $\min_{y \in A_2} \max_{x \in A_1} u_1(x, y)$.
 
-??? answer "Mateo's answer"
+??? answer "Anonymous answer"
 
     Handwritten solution, scanned.
 
@@ -100,7 +100,7 @@ The game is played as follows. First the principal offers a wage contract to the
 
 **(d)** Show that if $Q'(0) \le P(1)$, then in equilibrium $0 = w_0^* < w_1^* < 1$ and the equilibrium effort of the agent is positive.
 
-??? answer "Mateo's answer"
+??? answer "Anonymous answer"
 
     Handwritten solution, scanned.
 
@@ -128,7 +128,7 @@ The timing of the game is as follows:
 
 **(b)** Characterize an equilibrium.
 
-??? answer "Mateo's answer"
+??? answer "Anonymous answer"
 
     Handwritten solution, scanned.
 
@@ -152,7 +152,7 @@ Consider an expected-profit maximizing monopoly insurer in a market with two typ
 
 **(e)** Is the objective function of the monopoly implementable by a mechanism? Explain.
 
-??? answer "Mateo's answer"
+??? answer "Anonymous answer"
 
     Handwritten solution, scanned.
 
@@ -172,7 +172,7 @@ For each of the following statements either prove it or give a counter-example:
 
 **(b)** Consider a principal-agent problem with moral hazard. Suppose that both the principal and the agent are risk averse to the same degree; then the optimal incentive contract is first-best Pareto efficient.
 
-??? answer "Mateo's answer"
+??? answer "Anonymous answer"
 
     Handwritten solution, scanned.
 

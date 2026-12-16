@@ -38,7 +38,7 @@ These questions concern the investigation of two results of consequence for Walr
 1. Comment on why existence theorems in Walrasian general equilibrium theory, or in Cournot-Nash non-cooperative game theory, rely on Kakutani's theorem rather than that of Brouwer.
 2. Comment on why either fixed-point theorem has nothing to say on the cardinality of the set of fixed points. Has this issue any importance for questions of computation? Or of comparative statics?
 
-??? answer "Matt Zahn's answer"
+??? answer "Anonymous answer"
 
     Handwritten solution, scanned.
 
@@ -71,7 +71,7 @@ These questions concern the investigation of two results of consequence for Walr
 2. Briefly elucidate the use of the separating hyperplane theorem in the proof of the second fundamental theorem as you state it above.
 3. Give an informal verbal description of how the theorem would generalize for an economy with an arbitrary number of finite commodities, consumers and producers as articulated in Debreu's *Theory of Value*.
 
-??? answer "Matt Zahn's answer"
+??? answer "Anonymous answer"
 
     Handwritten solution, scanned.
 
@@ -102,7 +102,7 @@ Establish the following claims: for any bundle $x \in \mathbb{N}^\ell$ (of the d
 
 Show that $\mathcal{O} = \{(p^t, x^t)\}_{t=1}^{T}$ obeys GARP. (Note: be precise about which of the assumptions made in this question are actually used in your argument.)
 
-??? answer "Matt Zahn's answer"
+??? answer "Anonymous answer"
 
     Handwritten solution, scanned.
 
@@ -124,7 +124,7 @@ $$k^* = \frac{1}{16\, r \sqrt{wr}} \quad \text{and} \quad \ell^* = \frac{1}{16\,
 
 **(iv)** For the production function in case (i), the profit-maximizing choice of labor increases as $r$ falls, while in case (ii), a fall in $r$ could lead to a reduction in the use of labor. Relate these observations with properties of the production function.
 
-??? answer "Matt Zahn's answer"
+??? answer "Anonymous answer"
 
     Handwritten solution, scanned.
 
@@ -160,7 +160,7 @@ For the remaining parts, suppose that $v_A = 0$, players $B$ and $C$ each privat
 
 *(20 minutes for (f)–(g).)*
 
-??? answer "Matt Zahn's answer"
+??? answer "Anonymous answer"
 
     Handwritten solution, scanned.
 
@@ -194,7 +194,7 @@ The monopoly may offer separate policies contingent on whether or not the self-p
 
 In your answer make sure to formulate the insurer's problems before attempting to describe the insurance policies corresponding to the possible equilibria.
 
-??? answer "Matt Zahn's answer"
+??? answer "Anonymous answer"
 
     Handwritten solution, scanned.
 
@@ -214,7 +214,7 @@ In your answer make sure to formulate the insurer's problems before attempting t
 
 State and prove the revelation principle for implementation in dominant strategies.
 
-??? answer "Matt Zahn's answer"
+??? answer "Anonymous answer"
 
     Handwritten solution, scanned.
 

@@ -27,7 +27,7 @@ This question consists of five parts.
 
 **(e)** The question of the existence of a competitive equilibrium in an economy presupposes the solution of programming problems, but is conceptually more complicated on account of "interdependence" between agents' actions. Elucidate the nature of this interdependence and suggest a mathematical theorem that allows one to handle it.
 
-??? answer "Huan Zeng's answer"
+??? answer "Anonymous answer"
 
     Handwritten solution, scanned.
 
@@ -51,7 +51,7 @@ Each of the following statements is loosely expressed, but it should give you a 
 
 **(f)** Every Pareto optimal allocation is a competitive equilibrium.
 
-??? answer "Huan Zeng's answer"
+??? answer "Anonymous answer"
 
     Handwritten solution, scanned.
 
@@ -75,7 +75,7 @@ An incumbent faces the possibility of entry by a challenger. First the challenge
 
 **(e)** Consider a variant of the game in which the challenger is financially constrained so that it can survive at most $T - 2$ fights. Specifically, the variant differs from the original game in the following aspect: the histories in which (i) at the start of the game the challenger enters and (ii) the incumbent fights in $T - 1$ periods are terminal histories (the challenger has to exit). For the terminal history in which the incumbent fights in the first $T - 1$ periods, the incumbent's payoff is $M - (T - 2)F$ and the challenger's payoff is $-f - (T - 2)F$. For the terminal history in which the incumbent accommodates in one of the first $T - 1$ periods and fights in the remainder of these periods and in the last period, the incumbent's payoff is $C - (T - 2)F$ and the challenger's payoff is $-f + C - (T - 2)F$. Find a pure strategy SPE of this game.
 
-??? answer "Huan Zeng's answer"
+??? answer "Anonymous answer"
 
     Handwritten solution, scanned.
 
@@ -99,7 +99,7 @@ For the remaining questions, consider the game with two periods.
 
 **(c)** Find the pure strategy Perfect Bayesian Equilibrium (Equilibria) of the two-period game. Are there differences in the effort levels chosen by the opportunistic seller in each period? Explain why.
 
-??? answer "Huan Zeng's answer"
+??? answer "Anonymous answer"
 
     Handwritten solution, scanned.
 
@@ -121,7 +121,7 @@ Consider a preference relation $\succsim_2$ on the set $\mathcal{D}$ of the cumu
 
 **(c)** Does it display risk aversion?
 
-??? answer "Huan Zeng's answer"
+??? answer "Anonymous answer"
 
     Handwritten solution, scanned.
 
@@ -133,7 +133,7 @@ Consider a preference relation $\succsim_2$ on the set $\mathcal{D}$ of the cumu
 
 Let $\mathcal{B}$ be a set of subsets of $\mathbb{R}^n$ that includes all subsets of $\mathbb{R}^n$ of up to three elements, and let $c : \mathcal{B} \to \mathcal{B}$ be a *choice function*. Suppose that the choice structure $(\mathcal{B}, c)$ satisfies the weak axiom of revealed preference. Let $\succsim^*$ be a binary relation on $\mathbb{R}^n$ defined by $x \succsim^* y$ if and only if there is $B \in \mathcal{B}$ such that $x, y \in B$ and $x \in c(B)$. Show that $\succsim^*$ is complete and transitive.
 
-??? answer "Huan Zeng's answer"
+??? answer "Anonymous answer"
 
     Handwritten solution, scanned.
 
@@ -149,7 +149,7 @@ The utility of business travelers is $U(p, t; \theta_B) = v - \theta_B p - t$ an
 
 **(b)** How does the optimal price discrimination scheme depend on the underlying parameters $\lambda$, $\theta_B$, $\theta_T$ and $c$?
 
-??? answer "Huan Zeng's answer"
+??? answer "Anonymous answer"
 
     Handwritten solution, scanned.
 

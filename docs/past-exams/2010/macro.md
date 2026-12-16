@@ -53,7 +53,7 @@ Finally, the government is assumed to follow a balanced budget policy so that th
 
 **5.** Finally, undertake an analysis of the impact of each type of the government spending increase on steady state welfare. Will steady state welfare rise or fall with each type of government expenditure increase? Make whatever calculations are needed, and explain carefully the effects in economic terms.
 
-??? answer "Jeongwon (John) Son's answer"
+??? answer "Anonymous answer"
 
     Handwritten solution, scanned.
 
@@ -201,7 +201,7 @@ Thus, this model might be used to explain why low wealth of Wall Street could be
 
 Note: this problem is derived from Beaudry and Lahiri, 'Risk Allocation, Debt Fueled Expansion and Financial Crisis,' 2009.
 
-??? answer "Jeongwon (John) Son's answer"
+??? answer "Anonymous answer"
 
     Handwritten solution, scanned.
 
@@ -277,7 +277,7 @@ Otherwise the model is the same as usual. Assume that the central bank holds $M$
 - **(b)** In this version of the model, suppose that $G$ rises. Is the effect on $Y$ positive, negative, or ambiguous? <u>Either</u> prove your answer mathematically <u>or</u> explain by showing how the IS and/or LM curves shift (you do not need to do both).
 - **(c)** In this version of the model, suppose that $T$ rises. Is the effect on $Y$ positive, negative, or ambiguous? <u>Either</u> prove your answer mathematically or explain by showing how the IS and/or LM curves shift.
 
-??? answer "Jeongwon (John) Son's answer"
+??? answer "Anonymous answer"
 
     Handwritten solution, scanned.
 

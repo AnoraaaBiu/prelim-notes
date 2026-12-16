@@ -431,7 +431,10 @@ document$.subscribe(function () {
     while (node && !/^H[1-3]$/.test(node.tagName) && node.id !== "qthreads-config" &&
            !(node.classList && node.classList.contains("footnote"))) {
       if (node.tagName === "DETAILS" && node.classList.contains("answer")) {
-        staticAnswers.push(wrapAnswer(node, "md:" + qname + " · " + title(node.querySelector("summary"))));
+        // two answers with the same title under one question get " (2)", " (3)" so their comments stay apart
+        var sref = "md:" + qname + " · " + title(node.querySelector("summary"));
+        var dup = staticAnswers.filter(function (s) { return s.ref === sref || s.ref.indexOf(sref + " (") === 0; }).length;
+        staticAnswers.push(wrapAnswer(node, dup ? sref + " (" + (dup + 1) + ")" : sref));
       }
       last = node;
       node = node.nextElementSibling;

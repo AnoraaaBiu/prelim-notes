@@ -80,7 +80,7 @@ Does the GDP growth rate increase or decrease with the share of government debt 
 
 **1.6)** Following the Great Recession there have been debates between economists who think that it is important to implement fiscal consolidations early to stop the increase in government debt and economists who think that early fiscal consolidation is harmful. Which view do you think is more supported by this model? Explain why. What do you think is missing from the model to support the other view? [Give a heuristic answer—you are not asked to provide a full-fledged welfare analysis of a fiscal consolidation.]
 
-??? answer "Yusuf Suha's answer"
+??? answer "Anonymous answer"
 
     Handwritten solution, scanned.
 
@@ -102,7 +102,7 @@ Answer the following questions in a few paragraphs each including some algebra:
 - **b)** [10] What are the two main equilibrium conditions of the New Keynesian framework? Explain the intuition behind them. Do the two conditions fully describe the dynamics of a New Keynesian economy?
 - **c)** [10] What is a matching function in labor search models? Define its inputs and output. What properties does the matching function satisfy if there are "thick market effects" in the labor market? What if there are "crowding effects"? Explain the intuition.
 
-??? answer "Yusuf Suha's answer"
+??? answer "Anonymous answer"
 
     Handwritten solution, scanned.
 
@@ -134,7 +134,7 @@ Due to a commitment problem, it is not possible for financiers to borrow from ho
 
 **h)** If the government can credibly commit not to provide any bailouts, should it do so? How will this affect the investment choices of financiers?
 
-??? answer "Yusuf Suha's answer"
+??? answer "Anonymous answer"
 
     Handwritten solution, scanned.
 
@@ -171,7 +171,7 @@ $G$, $T$, $M$, $P$, and $\pi^e$ are exogenous.
 
 **D.** How does the answer to Part B change if the nominal interest rate is close to zero before the increase in $T$? Prove your answer mathematically *or* explain the result by showing how the IS and LM curves shift. Here, assume as in Part B that the central bank holds the money supply constant.
 
-??? answer "Yusuf Suha's answer"
+??? answer "Anonymous answer"
 
     Handwritten solution, scanned.
 
@@ -199,7 +199,7 @@ Derive numbers for the marginal product of capital and the depreciation rate. Sh
 
 **D.** Assume that, initially, the facts in Part C hold and that $g = 1\%$ and $n = 2\%$. Also, assume that the aggregate production function is Cobb-Douglas. If $n$ falls from 2% to 1%, what happens to the steady-state MPK? Derive a numerical answer.
 
-??? answer "Yusuf Suha's answer"
+??? answer "Anonymous answer"
 
     Handwritten solution, scanned.
 
