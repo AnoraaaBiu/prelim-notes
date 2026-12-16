@@ -91,3 +91,5 @@ extra:
   supabase_url: "https://zpcxlxbhgyalhwvnzcut.supabase.co"
   supabase_key: "sb_publishable_BbIdpbiXo6zLc67-b0P9NQ_I0VS46aJ"
   admin_github_id: "134399070"  # AnoraaaBiu, who can remove any answer or comment
+  # GoatCounter site code (the part before .goatcounter.com). Empty = no stats.
+  goatcounter: ""
